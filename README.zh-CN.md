@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文
 
-中文指南 · **[AI 科研 skill：给你的 AutoResearch 系统查漏补缺](AutoResearch.zh-CN.md)**
+中文指南 · **[AI 科研 skills](AutoResearch.zh-CN.md)**
 
 从研读文献到投稿回复，按研究阶段介绍 17 个 Skill 的用途、所需材料和判断依据。
 

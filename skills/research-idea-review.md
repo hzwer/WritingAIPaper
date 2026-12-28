@@ -41,4 +41,6 @@ For a new task, dataset, or platform, ask what the first release delivers if nob
 
 Recommend funding a first pilot, narrowing the proposal, deferring it, or declining it. State the value if solved, whether the result is likely to arrive in time, and only then the cost and feasibility. Name the smallest commitment and the observation that would reverse the recommendation. Stop before specifying a run matrix. For competing proposals, compare them under the same resource limit. Label proposed thresholds as judgments, not measured facts.
 
+When choosing among projects, record the strongest alternative, why you passed on it, and what would make you reconsider. On review, revisit those reasons. Publishing a paper on the chosen project does not establish that it was a better use of time than the one you never pursued.
+
 **Example:** Before training a router to pick the better of two models, use saved predictions to count how often the weaker model is right when the stronger one is wrong. If even an oracle cannot deliver the required accuracy gain, drop the accuracy pitch. A cost-saving router is a separate proposal.
