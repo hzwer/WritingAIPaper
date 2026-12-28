@@ -17,7 +17,17 @@ Use the most revealing contrast in the material. Don't invent demand or a litera
 
 If there isn't enough evidence to prefer a question, ask for a revealing pair of examples, such as one success and one failure of the same method. Label speculative leads as such.
 
+## What survives a new leaderboard?
+
+Suppose another team beats the score tomorrow. What could they still learn from this work? Look for a capability previously thought out of reach, a failure shared by strong methods, or a condition under which a familiar rule reverses. State what was expected, what happened instead, and where the difference disappears or remains untested.
+
+When several tricks work, ask what they have in common. A useful abstraction predicts another design that should work or a boundary where it should fail. Naming the tricks isn't enough. If the gain simply makes a task affordable for the first time, say that plainly rather than inventing a mechanism.
+
 ## Choose between questions, not pitches
+
+Give the topic its strongest plausible result without the fashionable tool's name. Would a specialist change a belief or practice? If the pitch is “nobody has tried B on A,” ask what makes transfer uncertain and what success or failure would teach us beyond compatibility. Check how practitioners already solve A, including workarounds outside the research literature.
+
+Distinguish a hard problem from a binding constraint. If a perfect solution to this subproblem would leave the main obstacle untouched, name that obstacle. An older approach can still matter where its replacement is unavailable; identify that setting rather than dismissing it by age.
 
 Compare the strongest alternatives under the same time horizon. For each, give the most informative plausible answer and who would act differently or which explanations it would separate. Then reverse the answer. Would that outcome also teach us something? A negative result is valuable only if the test could have detected the effect that matters.
 

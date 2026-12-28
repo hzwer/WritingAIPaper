@@ -19,6 +19,8 @@ If a candidate wins on average but violates a required constraint, don't trade t
 
 ## Put a price on one more try
 
+Compare the last few rounds with the original reason for doing the project. If only the rank is changing, ask whether the target still matters. If a rival beats the score but reproduces the surprising behavior, the race may be over while the finding is stronger. Check that the tasks and conditions match. Judge a follow-up on its own merits rather than extending the old budget.
+
 Describe the best next test, its full cost including analysis, and the best alternative use of that budget. Say what you would do after a positive, negative, or ambiguous result. If every outcome leads to the same action, skip the test. Do not extend the budget just because the latest run came close.
 
 ## Make a scoped recommendation

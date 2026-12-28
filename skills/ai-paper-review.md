@@ -9,7 +9,9 @@ Apply the principles of [Writing AI Conference Papers](https://github.com/hzwer/
 
 ## Find the core idea
 
-State the problem, the proposed change, and the result that matters in one sentence. If two different contributions compete for attention, point to the passages that suggest each reading. Check whether the title, abstract, introduction, and experiments promise and deliver the same contribution.
+Read the title and abstract first. What would a reader search for to find this work, and what comparison would they expect? Treat that first impression as a prediction to check against the paper, not a verdict on the topic.
+
+State the contribution in one sentence without the rank. For a method, name what it enables; for a finding, name the prior expectation, observed contrast, and conditions. If the most interesting result is buried in an ablation, check whether it holds beyond the examples that inspired it before suggesting a new headline.
 
 ## Test defensibility
 
@@ -21,6 +23,8 @@ For example, if only forward-pass latency was measured, replace “Our system is
 
 ## Read in order
 
+- **Read at three resolutions.** Compare the abstract's short account, the introduction's motivation, and the full argument. Flag where the problem, contribution, or scope changes. Replace a chronology of attempts with the reasoning the reader needs, retaining failures that constrain the conclusion.
+- **Read the figures alone.** When figures are supplied, follow the captions in order. Can a reader identify the comparison, conditions, and takeaway? Locate the first missing link. Check whether a step treated as common knowledge is actually the authors' contribution.
 - **Shorten confusion time.** Mark the first sentence where a reader needs a definition, motivation, or assumption introduced later. Suggest what to move and where.
 - **Increase information density.** Replace vague praise with a concrete observation. Cut repetition only when the reader loses no qualification, comparison, or logical step.
 - **Check the argument.** When a conclusion does not follow, identify the missing premise rather than adding a transition word.

@@ -29,11 +29,15 @@ Separate the **observation** from the **proposed explanation**. Would the observ
 
 ## Challenge the premise
 
+Finish the sentence “The closest work already does ___; what remains unknown is ___.” The difference may be a question, finding, or explanation rather than a new component. If the novelty lies in a combination, state what the combination enables that its parts did not. Name the result that would make the difference worth caring about.
+
 Compare the proposal with the closest work you can substantiate. Search by the problem and older terminology as well as the proposed method's name. Look for a negative result: which assumption behind that failure has changed? State what differs in the question, assumptions, method, or evidence. Distinguish papers actually checked from leads to investigate. If novelty is unresolved, give the specific comparison that could settle it rather than claiming priority.
 
 Find the assumption most likely to kill the project. Look first for a cheap check using existing results, a manual sample, or an upper bound. Identify any mismatch between what the pilot can show and what the full project needs.
 
 ## Make the call
+
+For a new task, dataset, or platform, ask what the first release delivers if nobody follows up. If its value depends on continued collection, adoption, or maintenance, identify who has actually committed to that work. Without that support, look for a smaller result that stands on its own.
 
 Recommend pursuing, narrowing, deferring, or stopping. State the value if solved, whether the result is likely to arrive in time, and only then the cost and feasibility. Name the smallest next commitment and the observation that would reverse the recommendation. For competing ideas, compare them under the same resource limit. Label proposed thresholds as judgments, not measured facts.
 

@@ -17,6 +17,8 @@ If the user supplied only fragments, use the smallest explicit assumptions that 
 
 ## Read across the seams
 
+Use the first sentence you can't honestly finish as a research prompt. “Unlike prior work…” may require reading the closest paper; “the gain comes from…” may require a control. Show the gap in the draft, then name the smallest check that would let the author fill it or drop the claim.
+
 Check whether the comparison answers the question in the title and whether the measured output matters to the intended user. Name the mismatch that would force the biggest rewrite. Leave cosmetic work alone.
 
 End with a specific feedback request: who could tell, what to show them, what to ask, and which answer would change the next step. Draft the request; don't send or publish it.

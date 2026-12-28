@@ -14,6 +14,7 @@ Choose the uncertainty that could reverse the immediate decision, not the first 
 | Uncertainty | Work to do now | Useful handoff |
 | --- | --- | --- |
 | What question is hiding in these observations? | Compare competing ways to frame the problem. | `research-taste` |
+| We found a surprise while tuning. What now? | Separate the exploratory observation from its explanation. Design a fresh test that could make the pattern disappear. | `experiment-design` |
 | Would success still matter by delivery? | Compare against doing nothing and the closest alternative. | `research-idea-review` |
 | Does the evidence justify another investment? | Compare the next test with stopping or spending elsewhere. | `early-stopping` |
 | Do the pieces fit? | Build one inspectable path from problem to outcome. | `rough-first-draft` |

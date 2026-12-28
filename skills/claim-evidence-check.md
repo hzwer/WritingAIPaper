@@ -9,6 +9,8 @@ Start from the author's words, not the result you expect to find. Respect the re
 
 ## Trace each assertion
 
+Separate “it happened once,” “it recurs under these conditions,” and “we know why.” A verified example can establish possibility, not prevalence. Repetition can establish a pattern without identifying its cause. A claim that the phenomenon is new also needs a comparison with prior observations, not just a new model name.
+
 Split compound claims. “Faster and more accurate across tasks” needs evidence for both properties and for their scope. Record the shortest identifying quote and its location. Point to the precise supporting or conflicting passage, table row and column, figure panel, or theorem and assumptions. A citation alone is not verification of the cited result.
 
 Check the inference that connects them:
@@ -18,6 +20,12 @@ Check the inference that connects them:
 - For matched examples, pair by ID within each split, not row order. Check duplicates and missing pairs. Separate how often a method wins from how much it wins or loses; count ties explicitly. Aggregate means alone cannot establish a win rate.
 - Look for counterexamples to universal claims. A higher mean need not imply consistent wins. A single run cannot establish stability; association alone does not identify a mechanism.
 - Check how the winning variant was selected. If the same examples guided repeated choices and supplied the headline result, label it exploratory. A rerun on the same examples does not undo selection.
+
+## Could the reporting choice change the winner?
+
+Trace the headline comparison back to measured, reproduced, or quoted numbers. A correctly copied baseline may still be incomparable. For speed claims, check hardware, precision, batch size, and where timing begins and ends. If protocols differ, label the figures separately rather than computing a speedup.
+
+Identify the most consequential choice the report leaves open, such as best seed versus mean, excluded failures, or equal weighting of tasks versus examples. Where records permit, recompute under a defensible alternative that answers the same question. If the ranking flips, report the dependency. If only the paper is available, name the missing record; missing detail is not proof of cherry-picking.
 
 ## Return an audit the author can act on
 

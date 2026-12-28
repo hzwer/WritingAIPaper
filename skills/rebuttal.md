@@ -13,6 +13,8 @@ Map reviewer IDs and question numbers to the underlying concerns. Group overlapp
 
 Prioritize objections that could invalidate the central result, then issues raised independently by several reviewers. Reserve space for direct questions. Don't give the longest review the largest share by default.
 
+Test your reading of a vague objection against the reviewer's words. “Incremental” might mean the closest work already did it, the gain is too small to matter, or the difference is buried. These call for a precise comparison, evidence of practical consequence, or a clearer explanation, respectively. Treat inferred concerns as hypotheses; answer the explicit question even when you suspect a deeper one.
+
 ## Draft the answer
 
 Lead with the answer, then cite a specific result or passage and explain how it bears on the objection. If the paper caused a misunderstanding, identify the ambiguity and offer clearer wording. When a reviewer is right, acknowledge the consequence and narrow the claim.
@@ -21,6 +23,6 @@ Distinguish evidence in the submission, verified new results permitted by the ve
 
 If a reviewer disputes a number, first reconstruct both readings using the same denominator, subset, and aggregation. When both are correct, explain the distinction and concede which wording in the paper went too far. Check whether a new analysis of existing data is permitted before including it.
 
-**Example:** A reviewer asks whether training costs are equal. “Both runs used 100k updates” is incomplete if batch sizes differ. Give total tokens if known. Otherwise state that updates were matched but equal token budgets have not been established.
+When a reviewer asks whether the method can do something the authors consider obvious, distinguish “easy to implement” from “shown to work.” If untested, say so. Keep a promising follow-up question separate from the response unless the authors have evidence they can report.
 
 Check the final draft against every question and the applicable limit. Report any unanswered items separately. If the platform's counting convention is unavailable, label the count as approximate.

@@ -18,6 +18,18 @@ These are illustrative numbers, not measurements of a particular model.
 
 **Leave a decision someone can resume.** Stop model-size trials for this target. Use the afternoon to test decode reuse. Reopen the model question if a representative workload shows inference on enough of the critical path to meet the target.
 
+## A hypothetical example: same score, different failures
+
+Two systems answer 80 of the same 100 questions correctly. Is there a paper here? The totals don't tell us whether they even missed the same questions.
+
+Suppose both miss ten questions. On the ten only A misses, the supporting paragraph often appears near the end of the input. A tempting headline is “A ignores late evidence.” But those questions could simply be harder for A for another reason.
+
+**Change the position, not the question.** On fresh questions with independent paragraphs, move the same supporting paragraph between the beginning and end by swapping it with a distractor. Keep the question, answer, and total length fixed. Counterbalance distractors and test both systems. Count correct-to-incorrect switches **and** the reverse, not just failures.
+
+**Decide what the result would buy.** If both systems lose accuracy, investigate a shared failure. If only A appears to decline, compare the size of the two changes directly before claiming A is more sensitive. If neither declines, drop the position story for these conditions. Even a reproducible drop would not by itself reveal the internal mechanism.
+
+The next useful result is a boundary on when the systems work, not necessarily a higher score.
+
 ## Who owns which decision?
 
 | Decision | Specialist | Done when |
