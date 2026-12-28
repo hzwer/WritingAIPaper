@@ -15,6 +15,12 @@ Start with the reader's research problem, current alternative, and constraints i
 
 A historical contribution can remain important even when rebuilding the system makes little sense. Conversely, a useful experimental design can survive the failure of the method it was designed to evaluate.
 
+## What did the field establish, and what did it inherit?
+
+If the next decision rests on something “everyone knows,” find the earliest basis you can verify and look for an independent test. Distinguish task requirements from conventions kept for historical comparisons and compromises imposed by the data or hardware of the time. Later adoption alone shows only that the practice persisted.
+
+If papers leave the rationale unclear, consult available original evaluation instructions, version-matched implementations, and public replication discussions. Treat concerns raised in discussion as leads. Say which have supporting records and which remain personal experience or conjecture.
+
 ## Extract one reusable idea
 
 Prefer a specific intervention, measurement, representation, or unexpected boundary over a general slogan. Locate it in the paper and describe what must stay true for the result to transfer. Identify the cheapest familiar alternative and explain why the proposed transfer might beat it. State the first condition under which you would expect it to fail.

@@ -27,6 +27,10 @@ Trace the headline comparison back to measured, reproduced, or quoted numbers. A
 
 Identify the most consequential choice the report leaves open, such as best seed versus mean, excluded failures, or equal weighting of tasks versus examples. Where records permit, recompute under a defensible alternative that answers the same question. If the ranking flips, report the dependency. If only the paper is available, name the missing record; missing detail is not proof of cherry-picking.
 
+For a claimed improvement in the quality–cost tradeoff, pair quality and cost for each measured configuration. Check for better quality at comparable cost or lower cost at matched quality. A single better but more expensive point shows only how much improvement accompanied the extra cost. If curves cross, identify the measured ranges where each method leads.
+
+Distinguish two uses of a metric: can it help select models trained with the same objective, and does optimizing it directly improve the outcome users care about? The first does not establish the second. When training objectives change, check whether independent downstream evaluations still support the interpretation.
+
 ## Return an audit the author can act on
 
 For each claim give **quote → evidence location → verdict and reason → smallest fix**. Use supported, partly supported, contradicted, or unverifiable from the supplied material. Missing evidence is not a contradiction. If sources disagree, show both rather than picking the convenient one.

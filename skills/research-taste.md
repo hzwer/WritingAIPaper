@@ -17,6 +17,10 @@ Use the most revealing contrast in the material. Don't invent demand or a litera
 
 If the contrast is unclear, look for a revealing pair in the notes or examples you may inspect. If none is available, explain how the choice depends on the missing observation. Ask for it only if the distinction matters; in an unattended run, leave the choice conditional.
 
+## What remains hard after a simple workaround?
+
+Ask how practitioners turn hard cases into ones existing methods handle well. What does the workaround preserve, and what does it discard? Look for two cases that appear equally difficult: one where the workaround suffices and another that needs exactly the information it loses. If only the latter remains hard, narrow the question to those cases and explain why they matter. Treat the distinction as a hypothesis until tested.
+
 ## What survives a new leaderboard?
 
 Suppose another team beats the score tomorrow. What could they still learn from this work? Look for a capability previously thought out of reach, a failure shared by strong methods, or a condition under which a familiar rule reverses. State what was expected, what happened instead, and where the difference disappears or remains untested.

@@ -15,6 +15,8 @@ Trace each result backward from report to aggregation input, predictions or meas
 
 Check what actually ran. A changed source file does not prove that the launched process imported it. Compare overrides, entry points, feature flags, checkpoint loading, and recorded runtime settings. Look for stale caches, reused output names, fallback implementations, and resumed jobs that combined incompatible settings. If the run revision is unavailable, do not assume today's source describes it.
 
+Comparison tables can mix fresh and quoted results row by row. Trace each decisive row back to who measured it, the original record, and the conditions. Several papers reusing one measurement provide one piece of evidence. Reproducing one row does not validate the others. If the text claims a common rerun but records point to an older table, identify the conflict and unresolved rows. Identical values alone do not establish reuse.
+
 ## Check the measurement
 
 - **Inputs and targets:** Identify where labels came from and what information was available at inference. Distinguish human annotations, synthetic targets, heuristic proxies, and model judgments. Check the relevant unit of split separation, including shared sources or near-duplicates where records permit.
@@ -22,6 +24,8 @@ Check what actually ran. A changed source file does not prove that the launched 
 - **Failures:** Distinguish setup errors, reproducible method failures, and unknown causes. Preserve evidence about feasibility separately from completed scores. Verify how the declared metric accounts for failures; do not silently exclude them or impute a score.
 - **Scoring:** Trace preprocessing, units, metric direction, normalization, weighting, and denominator. For learned judges, compare model versions, prompts, ordering, and access to reference answers. For timings, compare synchronization, batch size, warmup, hardware, and included stages.
 - **Selection:** Check whether the evaluation set, evaluator, or checkpoint rule changed during the search. A selected score can be computed correctly while lacking independent confirmation.
+
+When implementations share a metric name, check the version actually called, defaults, and order of conversions. Where records permit, compare both scoring procedures on the same saved predictions. Check shifts in each method’s score separately from changes in the gap between methods. Do not correct a whole table using an offset observed for one method.
 
 ## Reconcile the reported value
 

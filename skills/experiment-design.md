@@ -15,6 +15,12 @@ State the decision and the precise claim at stake. Check the authorized project 
 - **Mechanism:** Identify the strongest rival explanation and choose a contrast where the two predictions differ. A method can work without settling why.
 - **Practical value:** Measure the downstream outcome and constraints that determine adoption.
 
+## Can the benchmark resolve the difference that matters?
+
+Specify what information is available at inference and what output is required. Systems with different access can still be compared for practical use, but report them in separate groups. Do not credit a method for an advantage that extra information could explain. To isolate the method, prioritize a comparison with equal access.
+
+Use existing results to check how many independent cases cover the conditions of interest and whether sampling variation or scoring implementations could obscure differences among strong methods. Keep a weakly discriminating benchmark for historical context if useful, but seek more informative evidence for the main claim. Choose by target coverage and measurement precision, not by which benchmark favors the new method.
+
 ## Turn a surprise into a test
 
 For an unexpected pattern, specify where it appeared and a nearby case where it might disappear. Include a strong existing method if needed to distinguish a shared failure from a method-specific effect. For a newly proposed task, establish that the cases matter independently of which model wins.
@@ -28,6 +34,8 @@ For each essential comparison specify what changes, what stays fixed, and what q
 Choose a primary metric and a practically meaningful change before seeing results. Specify the unit of replication. Paired examples can measure evaluation uncertainty but do not replace independent training runs. Keep tuning separate from the final held-out comparison.
 
 If a few examples drive the result, inspect them alongside ordinary cases to generate explanations. Don't remove them because they hurt the average. Test the proposed failure pattern on fresh cases selected without seeing either method's scores. For a claim about prevalence, sample the target population, not just suspected failures.
+
+When training data and recipes changed along with the method, distinguish comparing historical systems from estimating progress due to the method. For the latter, prioritize training the older method under the new conditions with a fair tuning opportunity. If convergence speed changes, separate the gap at a fixed budget from the gap after more extensive training. Without the latter, do not infer a performance ceiling.
 
 ## Order runs by what they unlock
 
