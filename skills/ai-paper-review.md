@@ -7,6 +7,12 @@ description: Give a qualitative assessment of an AI manuscript or revision for p
 
 Assess the manuscript a reader actually receives, using the [handbook](https://github.com/hzwer/WritingAIPaper/blob/main/Handbook.md). Keep the author's private explanations separate from what the text communicates. For an excerpt or extracted PDF, distinguish “not visible here” from “missing from the paper.” Follow the requested review scope and venue criteria.
 
+## Set the review date
+
+For a retrospective review, name the manuscript version and evidence cutoff. Prefer the submission date; label the first preprint date as a proxy if that is all you have. Use material public by then to reconstruct what peers could achieve, what blocked progress, and what data and compute were available. Compare against feasible alternatives at that time, not later baselines. Distinguish independent concurrent work from established precedents.
+
+Give a period-specific basis for each judgment of importance and novelty. Separate the manuscript’s account from independently verified predecessors; state which judgments are conditional if key context is missing. Record the review before discussing later citations, adoption, or criticism separately. Subsequent popularity cannot justify the original assessment.
+
 ## Find the core idea
 
 Read the title and abstract first. What would a reader search for to find this work, and what comparison would they expect? Treat that first impression as a prediction to check against the paper, not a verdict on the topic.
@@ -14,6 +20,12 @@ Read the title and abstract first. What would a reader search for to find this w
 Identify the problem and the closest alternative addressing it under comparable constraints. What was already possible? State in one sentence what the paper newly enables, explains, or calls into question, without citing its rank. If the components were known, check whether their combination made a previously impractical result feasible.
 
 Distinguish the paper's account of prior work from sources you checked yourself. If the closest comparison is unavailable, say what remains unresolved rather than claiming priority or inventing a citation.
+
+## Separate the problem, the idea, and the result
+
+Set aside the size of the reported gain. Whose practice or understanding would change if this specific problem were solved? Then assume the proposal works. Describe it and its closest predecessor in the same terms and identify the smallest substantive difference. Return to the evidence: what do we now know that we did not know before? A new idea can remain untested; a careful replication can correct an important misconception.
+
+When scoring dimensions, follow the supplied rubric. If one flaw lowers several scores, justify each deduction. For example, giving one method twice the compute complicates attribution. That alone does not make the problem unimportant, the idea derivative, or the writing unclear. If the claimed contribution is a compute saving, explain why that too is at stake. Where the rubric permits, mark insufficient evidence as unknown rather than assigning a midpoint.
 
 ## Test defensibility
 

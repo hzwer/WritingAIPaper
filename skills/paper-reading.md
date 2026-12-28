@@ -34,4 +34,6 @@ Separate three questions: Did the authors demonstrate the behavior? Under which 
 
 Lead with the answer to the reader's question, then give the reasoning and the evidence they should inspect themselves. Include one tempting misreading and the detail that rules it out when it clarifies the main idea. For a newcomer, define the prerequisite at the point it becomes necessary. For a specialist, spend that space on the assumption or comparison that changes the interpretation.
 
-If asked about subsequent influence, separate documented reuse from later work that merely looks similar. Do not use later advances to judge what was novel at publication. Stop at understanding the paper unless the reader requests a review or follow-up proposal.
+If asked about influence, locate a passage, method, or table in a citing paper. What did the later authors use? Without the earlier work, would they need to change a background sentence, redo a comparison, or redesign their method? One paper can use a source in several ways. Benchmarking against it does not endorse its explanation, and resemblance alone does not establish reuse. One example establishes a use, not how common it is.
+
+Do not use later advances to judge what was novel at publication. Stop at understanding the paper unless the reader requests a review or follow-up proposal.
