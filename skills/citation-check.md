@@ -17,7 +17,7 @@ Prioritize citations that determine novelty, baseline numbers, dataset propertie
 
 ## Verify the source
 
-Resolve the identifier, title, authors, venue, and year against the supplied original or an authoritative record when available. Check whether the cited preprint and publication describe the same result. A matching title or resolving DOI alone does not establish that the cited version contains a particular theorem or number.
+Check the supplied originals and authorized sources before requesting missing records. Resolve the identifier, title, authors, venue, and year. If only metadata is accessible, verify identity and leave substantive support open. Check whether the cited preprint and publication describe the same result. A matching title or resolving DOI alone does not establish that the cited version contains a particular theorem or number.
 
 Distinguish formatting differences from mistaken identity. If identifiers disagree, show the conflicting records and leave the match unresolved until verified. A failed lookup may reflect an incorrect identifier, restricted access, or incomplete indexing. Do not label a source fabricated solely because one search failed.
 

@@ -1,6 +1,6 @@
 ---
 name: ai-paper-review
-description: Review an AI manuscript or revision for contribution, validity, and readability. Use for peer review or pre-submission feedback, not for teaching a published paper or selecting follow-up projects.
+description: Give a qualitative assessment of an AI manuscript or revision for peer review or pre-submission feedback. Judge the overall contribution, validity, and readability rather than auditing every claim or teaching the paper.
 ---
 
 # Review an AI paper
@@ -27,11 +27,13 @@ A simple, inexpensive change with reliable gains across genuinely different sett
 
 When a result contradicts extensive prior evidence, ask whether the new protocol can recover the earlier effect under its original conditions. Check implementation, tuning, training regime, and changes to the baseline. Identify a condition that could reconcile both results. A failed reproduction alone does not invalidate a body of work; its reputation does not invalidate the new result either.
 
-Before raising a major concern, look for the strongest answer already in the paper or supplied supplement. Withdraw the objection if answered. If the answer is buried, point to it and ask for better placement. Request an experiment only when you can say which plausible outcome would change your judgment.
+Before raising a major concern, check the paper and any authorized supplements for the strongest answer. Withdraw the objection if answered. If the answer is buried, point to it and ask for better placement. If a record is unavailable, identify what you could not check and assess the rest. Never treat lack of access as a demonstrated flaw.
+
+Match requests to the claim. A credible demonstration can establish possibility; prevalence requires coverage. A superiority claim calls for comparable conditions, a causal explanation for a discriminating control, and an engineering benefit for evidence under the relevant operating constraints. Request only evidence that could change your judgment. Do not append a generic list of experiments.
 
 ## For authors: read the draft in order
 
-Separate fixes the author can make in prose from those requiring new evidence. Offer the narrowest accurate wording before recommending another experiment. Read that wording back against the title: if the contribution no longer holds, flag the change in scope rather than declaring the issue fixed.
+Separate prose fixes from gaps requiring new evidence. Write the strongest claim the evidence supports, and no stronger. Preserve the established scope and magnitude. Read that wording back against the title: if the contribution no longer holds, flag the change in scope rather than declaring the issue fixed.
 
 For example, if only forward-pass latency was measured, replace “Our system is twice as fast” with “On the tested hardware, our model halves forward-pass latency relative to [baseline].” Use the actual baseline and measured ratio from the draft; do not infer end-to-end speed.
 
@@ -45,6 +47,8 @@ For example, if only forward-pass latency was measured, replace “Our system is
 
 On a revised draft, revisit the strongest earlier objection. Did new evidence resolve it, did a narrower claim remove it, or did the wording merely become more persuasive? If the earlier draft or feedback isn't available, don't invent a review history.
 
-Lead with the strongest defensible contribution and the uncertainty that most affects the reader's decision. Anchor each major judgment in a specific passage, figure, or result. Drop generic objections that could apply unchanged to any paper.
+For a full review, lead with an explicit qualitative judgment, not just pros and cons. State whether the central contribution is convincing, promising but unresolved, or unsupported, in your own words. Explain the decisive reason, the strongest counterargument, and what would change your assessment. Give a numerical score or formal acceptance recommendation only if requested or required by the supplied rubric. For an excerpt or targeted edit, judge only the requested scope.
+
+Anchor major judgments in specific passages, figures, or results. Drop generic objections that could apply unchanged to any paper. Leave exhaustive claim audits, experiment plans, and manuscript rewrites out unless requested.
 
 For authors, describe the likely misreading and propose a specific edit or evidence check. Keep optional style edits separate. If asked to rewrite, preserve technical notation, citations, numbers, and uncertainty; flag unresolved facts rather than inventing them.

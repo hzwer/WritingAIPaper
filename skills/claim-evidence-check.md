@@ -1,11 +1,11 @@
 ---
 name: claim-evidence-check
-description: Audit specific paper claims against supplied tables, figures, proofs, or sources. Use for traceable support judgments, numerical consistency checks, and defensible replacement wording.
+description: Determine whether specific statements follow from reported results, figures, proofs, or sources. Return evidence locations, verdicts, and defensible wording. Do not certify the execution of a run or grade the manuscript.
 ---
 
 # What exactly does the evidence establish?
 
-Start from the author's words, not the result you expect to find. Respect the requested scope. If reviewing a long paper, prioritize claims in the title, abstract, and conclusion that would change the contribution if withdrawn.
+Start from the author's words. Check authorized tables, appendices, and any existing audit before asking for more. If a number is disputed, distinguish what follows **if it is correct** from what has been verified. For a long paper, prioritize claims whose withdrawal would change the contribution.
 
 ## Trace each assertion
 
@@ -31,6 +31,6 @@ Identify the most consequential choice the report leaves open, such as best seed
 
 For each claim give **quote → evidence location → verdict and reason → smallest fix**. Use supported, partly supported, contradicted, or unverifiable from the supplied material. Missing evidence is not a contradiction. If sources disagree, show both rather than picking the convenient one.
 
-Offer a sentence supported by the available evidence. Say what additional evidence would justify the original only if the stronger claim matters.
+Write the strongest claim the evidence supports, and no stronger. Keep demonstrated gains, scope, and useful negative findings intact. If only the explanation fails, remove or qualify the explanation, not the result. Identify missing evidence only if it changes the claim; don't design a new study.
 
 **Example:** “Our method improves every dataset by 5%.” Table 2 gives accuracy A: 80% → 85%, B: 90% → 89%. The universal claim is contradicted. Write “Accuracy rose 5 percentage points on A and fell 1 point on B.” Do not silently drop B.

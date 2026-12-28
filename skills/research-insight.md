@@ -5,7 +5,7 @@ description: Extract a transferable idea from one or more papers and decide whet
 
 # What is worth carrying forward?
 
-Start with the reader's research problem, current alternative, and constraints if known. Without a target project, stay within the problem class the paper addresses. Ask for a missing constraint only if different answers would change the recommendation. Don't invent a lab, compute budget, or intended application.
+Start with the reader's research problem, current alternative, and constraints if known. Look first in the supplied paper and authorized project notes. Without a target project, stay within the problem class the paper addresses. If a missing constraint would change the recommendation, state both branches and flag the missing input. Don't invent a lab, compute budget, or intended application.
 
 ## Make two separate judgments
 
@@ -27,8 +27,6 @@ Identify what a reader might copy by mistake. A particular implementation may be
 
 Recommend one action: reproduce the result, adapt part of the method, extend the finding, cite it as context, or move on. Give the strongest reason against your recommendation. State which new evidence would change your mind. Declining to pursue a direction requires a reason tied to the reader's goal, not merely a missing detail in the paper.
 
-When a follow-up is worthwhile, propose the smallest test that can reveal something beyond a better score. Specify what changes, what stays fixed, and what the main competing explanations predict. Explain what a positive, negative, or inconclusive result would change. If every outcome leads to the same decision, choose a different test or recommend no new work.
-
-For a student exploring several topics, favor short probes that expose different kinds of work. Let the student judge which questions they want to keep pursuing; don't infer personal interest from a promising score.
+End at the transfer decision. If the useful part is a measurement protocol, explain what it can distinguish in the new setting. If it is a method, name the resource or assumption a reader might overlook when reusing it. Leave broader topic selection and detailed experimental design to separate requests.
 
 Return the recommendation first, followed by the evidence, transfer boundary, and next decision. Clearly distinguish reported findings from your proposal. Do not turn a speculative follow-up into an attributed result or launch experiments on the reader's behalf.

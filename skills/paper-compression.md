@@ -5,7 +5,7 @@ description: Shorten a research paper, abstract, or LaTeX passage to a word, cha
 
 # Shorten the paper without changing the result
 
-Identify the target, counting convention, editable sections, and protected material. If the user asks for cuts only, mark candidates rather than silently rewriting. Keep the original language and source format.
+Identify the target, counting convention, editable sections, and protected material from the brief and available venue instructions. If a limit is missing, make only clearly lossless cuts and leave compliance unverified. Ask for the limit only when needed for further cuts. If the user asks for cuts only, mark candidates rather than silently rewriting. Keep the original language and source format.
 
 ## Cut in order of information loss
 

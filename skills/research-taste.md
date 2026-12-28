@@ -1,6 +1,6 @@
 ---
 name: research-taste
-description: Find and compare research questions hidden in observations, failed experiments, or recurring user problems. Use when choosing what to study or reframing a direction, before committing to a particular method.
+description: Turn observations, conflicting findings, or recurring user problems into research questions and compare their value. Use to choose or reframe the question, not to approve a concrete proposal or mine raw run histories.
 ---
 
 # Which question is worth asking?
@@ -15,7 +15,7 @@ Use the most revealing contrast in the material. Don't invent demand or a litera
 - **Failure versus expectation.** Where does a simple baseline win, a scaling trend reverse, or a result depend on a supposedly irrelevant detail? What assumption would have to be wrong?
 - **Old idea versus new conditions.** What recently became cheap, measurable, or possible? Identify the old constraint before proposing to revisit an abandoned approach.
 
-If there isn't enough evidence to prefer a question, ask for a revealing pair of examples, such as one success and one failure of the same method. Label speculative leads as such.
+If the contrast is unclear, look for a revealing pair in the notes or examples you may inspect. If none is available, explain how the choice depends on the missing observation. Ask for it only if the distinction matters; in an unattended run, leave the choice conditional.
 
 ## What survives a new leaderboard?
 
@@ -33,7 +33,7 @@ Compare the strongest alternatives under the same time horizon. For each, give t
 
 Prefer a question that changes several decisions over a trick that wins one comparison, all else equal. Give a narrow problem its due if it removes a frequent bottleneck. Don't rank by difficulty, trendiness, or how impressive the proposed machinery sounds.
 
-Recommend one question in plain language. Compare it with the strongest real alternative, if any. Give the cheapest observation that could reverse the choice. If the alternatives share a hidden assumption, test it before choosing between them.
+Return the question in plain language and explain why it deserves attention over the strongest alternative. If the choice hinges on an unresolved assumption, name it. When a student is exploring interests, offer a short list of questions that expose different kinds of research rather than inferring a preference from early scores. Leave proposal approval and experiment planning to separate requests.
 
 ## Example: two papers hiding in a failure
 

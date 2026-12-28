@@ -5,7 +5,7 @@ description: Triage final conference submission risks in the last hours before a
 
 # Check the submission that will actually be reviewed
 
-Identify the venue, year, track, submission stage, exact deadline with time zone, and time remaining. Distinguish registration, paper, and supplementary deadlines. Prefer the current official instructions and portal notices. Flag missing or conflicting rules instead of assuming another conference's policy.
+Identify the venue, year, track, submission stage, exact deadline with time zone, and time remaining. Distinguish registration, paper, and supplementary deadlines. Check available official instructions and authorized portal information before asking the author. If rules are missing or conflict, flag the affected decision and continue independent checks instead of assuming another conference's policy.
 
 ## Protect the submission window
 

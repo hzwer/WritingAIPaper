@@ -7,6 +7,8 @@ description: Check whether code, data, run configurations, logs, and evaluation 
 
 Identify the result that matters most to the decision. Start with a specific table cell, plotted point, or reported improvement and its comparator. Record the exact value, units, aggregation, and stated conditions. Audit the smallest set of artifacts that can verify or overturn that comparison. A successful process exit, an agent's summary, and a verified result are different things.
 
+Inspect the linked records within authorized scope before requesting missing inputs. A summary table alone permits a consistency check, not verification of the run. Report the status of the number and its comparability; leave conclusions about novelty, mechanism, or the paper's merit to separate reviews.
+
 ## Follow the executed path
 
 Trace each result backward from report to aggregation input, predictions or measurements, evaluator, model checkpoint, resolved configuration, code revision, and data split. Use available IDs and paths as references. Distinguish files inspected directly from descriptions supplied by the author. Mark gaps rather than filling them from plausible defaults.
@@ -17,6 +19,7 @@ Check what actually ran. A changed source file does not prove that the launched 
 
 - **Inputs and targets:** Identify where labels came from and what information was available at inference. Distinguish human annotations, synthetic targets, heuristic proxies, and model judgments. Check the relevant unit of split separation, including shared sources or near-duplicates where records permit.
 - **Coverage:** Reconcile expected cases with attempted, scored, skipped, and failed cases. Check both methods against the same eligible population. Identify exclusions that depend on the method's output.
+- **Failures:** Distinguish setup errors, reproducible method failures, and unknown causes. Preserve evidence about feasibility separately from completed scores. Verify how the declared metric accounts for failures; do not silently exclude them or impute a score.
 - **Scoring:** Trace preprocessing, units, metric direction, normalization, weighting, and denominator. For learned judges, compare model versions, prompts, ordering, and access to reference answers. For timings, compare synchronization, batch size, warmup, hardware, and included stages.
 - **Selection:** Check whether the evaluation set, evaluator, or checkpoint rule changed during the search. A selected score can be computed correctly while lacking independent confirmation.
 

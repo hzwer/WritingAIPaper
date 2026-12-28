@@ -5,7 +5,7 @@ description: Build the smallest complete, critique-ready version of a research p
 
 # Make the whole thing visible
 
-Produce an artifact someone can criticize now, not a plan for producing it later. Ask what can only go wrong when the pieces meet. Spend the first pass making that failure visible.
+Start with an observation or a concrete insight from the available notes, results, or related work. If you can find neither in the authorized materials, frame the draft around an open question and flag the missing premise rather than inventing a finding. Produce an artifact someone can criticize now, not an experiment plan. Ask what can only go wrong when the pieces meet.
 
 ## Cover one path end to end
 

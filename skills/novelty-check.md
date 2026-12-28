@@ -11,7 +11,7 @@ Start by rewriting the proposed contribution without its project name, acronym, 
 
 Clarify whether the user wants to know what was available at a historical submission date or what is known today. Use a stated cutoff for priority questions. Distinguish the first public version containing the relevant result from a later revision or conference date. If dates or versions are unresolved, leave priority open.
 
-Respect restrictions on unpublished ideas. Do not send confidential drafts or distinctive private details to external search services without permission. With only a supplied library, state its coverage. Without search access or source materials, provide a search plan and candidate leads, not a completed novelty verdict.
+Check available sources within the authorized scope before requesting more. Do not send confidential drafts or distinctive private details to external search services without permission. With only a supplied library, state its coverage. Without search access or source materials, provide a search plan and unverified leads, not a completed novelty verdict. Report what remains distinct, not whether the project deserves funding.
 
 ## Search by substance
 

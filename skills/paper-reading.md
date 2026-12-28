@@ -11,7 +11,7 @@ Start from the reader's question and background. If they ask about a particular 
 
 Explain what was difficult before this work, how the closest alternatives approached it, and what counted as success. Compare approaches that address the same problem under similar constraints. Make one difference concrete: which assumption, operation, or observation changed what researchers could do?
 
-Distinguish the authors' description of a cited paper from a comparison you have independently checked. If you have only the abstract or extracted text, identify the missing figure, proof, or protocol that limits your reading. Don't infer priority from an incomplete literature search.
+Distinguish the authors' description of a cited paper from a comparison you have independently checked. Look for missing figures or proofs in the accessible PDF and supplements within scope. If you have only the abstract or extracted text, explain what it supports and identify the missing item that limits your reading. Don't infer priority from an incomplete literature search.
 
 ## Reconstruct the central idea
 

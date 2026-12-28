@@ -5,7 +5,7 @@ description: Triage peer reviews and draft an author response under venue rules 
 
 # Answer the concern behind the review
 
-Identify the response format, limit and counting unit, and any rules on new results, links, or anonymity. Use the supplied rules for the relevant year and track. If unavailable, draft provisionally and flag what must be checked.
+Identify the response format, limit and counting unit, and any rules on new results, links, or anonymity. Check the supplied rules and authorized official sources for the relevant year and track. If unavailable, draft provisionally using submission evidence, flag what needs checking, and keep any new material out of the proposed response until permitted.
 
 ## Decide where to spend words
 

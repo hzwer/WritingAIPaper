@@ -5,13 +5,13 @@ description: Reduce formulaic or AI-sounding prose in English and Chinese essays
 
 # Reduce AI-sounding prose
 
-Read the whole draft before editing a short passage. For each proposed cut, ask: “What would the reader miss or misunderstand without this sentence?” Don't infer who wrote a passage from its style.
+Read the available draft for context before editing the requested passage. If only an excerpt is available, preserve references that may matter outside it. For each proposed cut, ask: “What would the reader miss or misunderstand without this sentence?” Don't infer who wrote a passage from its style.
 
 ## Identify the reader
 
 Find the point the author most wants the reader to accept. What does the author assume the reader already knows? If the author provides a writing sample, notice how they use examples, what they leave unexplained, and how confidently they draw conclusions. Don't borrow personal experiences from the sample.
 
-If the draft explains basic terms to specialists but skips a step newcomers need, point to both passages. Ask who the audience is only when the answer would change an edit.
+Look for audience cues in the brief and surrounding text. If the draft explains basic terms to specialists but skips a step newcomers need, point to both passages in feedback mode. If the audience is unclear, preserve ambiguous passages rather than guessing.
 
 ## Decide what to cut
 
@@ -24,7 +24,7 @@ Mentally sum up what each paragraph adds in one sentence. When adjacent paragrap
 
 ## Match the requested edit
 
-Default to **marking whole sentences for deletion**. For a long draft, start with the short passage that would benefit most and wait for the author to review it. If the user specifies a section or requests the full draft, follow that scope. Keep the draft in its original language.
+Default to **marking whole sentences for deletion**. Keep the original language and respect the requested scope. In an interactive session with a long draft and no stated scope, offer a short sample for feedback. In an unattended workflow, complete the assigned text without waiting for feedback. Leave uncertain cuts unmade and flag them separately only if commentary is allowed. Don't impose a length target or rewrite to fit a page limit.
 
 - **Feedback only:** Quote a short passage, explain where the reader loses the thread, and suggest what to cut, keep, move, or ask the author. Don't rewrite the passage.
 - **Cuts only:** Mark candidates in place with `~~A complete sentence.~~` Change nothing else, including wording, punctuation, order, and paragraph breaks. Keep the sentence if only part of it should go or if a later reference depends on it. If the user requests markup alone, omit commentary.

@@ -22,7 +22,7 @@ Choose the most revealing comparisons the records permit:
 - **Hidden costs:** Does the same mean conceal a change in the distribution of failures, resource use, or performance on a consequential subset? Check denominators and the size as well as the frequency of changes.
 - **Unnecessary machinery:** Does a simpler variant repeatedly match the full method? Check whether the measurements are precise enough to distinguish a practically meaningful difference.
 
-Treat crashes, timeouts, and early terminations as separate outcomes. They may reveal a feasibility boundary, but unfinished trajectories are not final scores. Check whether the search policy systematically stopped one family sooner.
+Separate infrastructure failures from reproducible method failures under comparable conditions. The latter may reveal a stability or feasibility boundary. If the cause is unknown, say so. Unfinished trajectories are not final scores. Check whether the search policy systematically stopped one family sooner.
 
 ## Try to make the pattern disappear
 
@@ -30,8 +30,8 @@ For the best candidate, identify a mundane explanation such as a measurement cha
 
 State how many variants, metrics, and slices were examined when known. A pattern chosen after inspection is exploratory even if it appears in several plots from the same runs. Never present an unexamined subset as an independent holdout if its aggregate score guided selection.
 
-## Recommend a decisive follow-up
+## Report the pattern and one check
 
-Lead with the strongest observation, the exact contrast and source records, and the main competing explanation. Describe one fresh comparison that separates them. Specify the prediction, scope, primary measure, and outcome that would make you abandon the idea before looking at new data.
+Lead with the strongest observation, the exact contrast and source records, and the main competing explanation. Look for the missing comparison in the authorized history before asking for it. Give one falsifiable prediction for fresh evidence and the result that would undermine it. Stop there: leave configurations, sample sizes, run order, and budget allocation to experiment planning.
 
 If the records cannot support a meaningful contrast, say so. Identify the smallest missing record or condition rather than generating a list of speculative discoveries. Distinguish “unexpected in these runs” from “new to the field”; the latter needs a literature check.

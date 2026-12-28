@@ -1,6 +1,6 @@
 ---
 name: research-idea-review
-description: Assess a concrete AI research proposal before committing resources. Check timing, value versus difficulty, novelty concerns, and the premise to test in a first pilot.
+description: Decide whether a concrete AI research proposal merits an initial investment. Assess timing, value, feasibility, and the riskiest premise. Use for proposal review, not open-ended topic selection, systematic prior-work search, or renewal after a pilot.
 ---
 
 # Is this idea worth pursuing?
@@ -31,7 +31,7 @@ Separate the **observation** from the **proposed explanation**. Would the observ
 
 Finish the sentence “The closest work already does ___; what remains unknown is ___.” The difference may be a question, finding, or explanation rather than a new component. If the novelty lies in a combination, state what the combination enables that its parts did not. Name the result that would make the difference worth caring about.
 
-Compare the proposal with the closest work you can substantiate. Search by the problem and older terminology as well as the proposed method's name. Look for a negative result: which assumption behind that failure has changed? State what differs in the question, assumptions, method, or evidence. Distinguish papers actually checked from leads to investigate. If novelty is unresolved, give the specific comparison that could settle it rather than claiming priority.
+Use available related work and any existing novelty assessment. Check the cited comparison in authorized sources before asking for missing material. If priority remains uncertain, assess the proposal under both possibilities: is it worth doing if the method is new? What if the method is known but the result in this setting is not? Flag the precedent that would change the decision. Do not turn the review into a literature search or certify priority.
 
 Find the assumption most likely to kill the project. Look first for a cheap check using existing results, a manual sample, or an upper bound. Identify any mismatch between what the pilot can show and what the full project needs.
 
@@ -39,6 +39,6 @@ Find the assumption most likely to kill the project. Look first for a cheap chec
 
 For a new task, dataset, or platform, ask what the first release delivers if nobody follows up. If its value depends on continued collection, adoption, or maintenance, identify who has actually committed to that work. Without that support, look for a smaller result that stands on its own.
 
-Recommend pursuing, narrowing, deferring, or stopping. State the value if solved, whether the result is likely to arrive in time, and only then the cost and feasibility. Name the smallest next commitment and the observation that would reverse the recommendation. For competing ideas, compare them under the same resource limit. Label proposed thresholds as judgments, not measured facts.
+Recommend funding a first pilot, narrowing the proposal, deferring it, or declining it. State the value if solved, whether the result is likely to arrive in time, and only then the cost and feasibility. Name the smallest commitment and the observation that would reverse the recommendation. Stop before specifying a run matrix. For competing proposals, compare them under the same resource limit. Label proposed thresholds as judgments, not measured facts.
 
 **Example:** Before training a router to pick the better of two models, use saved predictions to count how often the weaker model is right when the stronger one is wrong. If even an oracle cannot deliver the required accuracy gain, drop the accuracy pitch. A cost-saving router is a separate proposal.

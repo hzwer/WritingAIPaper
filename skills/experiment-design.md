@@ -1,15 +1,23 @@
 ---
 name: experiment-design
-description: Plan informative AI experiments and ablations under a compute or time budget. Use to distinguish competing explanations, choose controls, or decide which run to do next.
+description: Produce a concrete experiment or ablation plan for a defined question and budget. Choose controls, measurements, configurations, and run order, not whether to keep funding a research direction.
 ---
 
 # Which experiment would change the decision?
 
-State the decision, the leading explanation, and the strongest plausible alternative. Predict what each explanation implies for the proposed measurement. If both predict the same outcome, explain what the run can still establish or choose a different comparison.
+State the decision and the precise claim at stake. Check the authorized project records for existing comparisons and budget limits. If a key constraint remains unknown, give a conditional plan and flag which choice depends on it.
+
+## Match the test to the claim
+
+- **Possibility:** A verified case can demonstrate a capability. Check for shortcuts or accidental access to the answer. Don't demand a population estimate unless the claim concerns frequency.
+- **Generality:** Sample the intended range of conditions and report uncertainty at the relevant unit of replication.
+- **Superiority:** Match the resource and selection rules the comparison promises, not every conceivable budget.
+- **Mechanism:** Identify the strongest rival explanation and choose a contrast where the two predictions differ. A method can work without settling why.
+- **Practical value:** Measure the downstream outcome and constraints that determine adoption.
 
 ## Turn a surprise into a test
 
-For an unexpected pattern, specify the conditions under which it appeared and a nearby case where it might disappear. Vary the suspected factor while holding plausible substitutes fixed. Include a strong existing method: a failure shared across methods and an advantage unique to the proposal are different findings. For a newly proposed task, establish that the cases matter independently of which model wins.
+For an unexpected pattern, specify where it appeared and a nearby case where it might disappear. Include a strong existing method if needed to distinguish a shared failure from a method-specific effect. For a newly proposed task, establish that the cases matter independently of which model wins.
 
 ## Spend the budget on contrasts
 
@@ -29,7 +37,7 @@ Before inspecting scores, decide how to select checkpoints, tune baselines, hand
 
 Before scaling, walk one example through data selection, training or inference, scoring, and interpretation. Identify anything the small test cannot establish. If a proxy is much cheaper than the real outcome, say how to check that improvements transfer before optimizing it repeatedly.
 
-Separate exploration from confirmation. Record each attempted change, budget, outcome, and reason to keep or drop it. A crash tests the setup, not the hypothesis. If many variants compete on one validation set, reserve budget to check the selected variant against the baseline on untouched data.
+Record attempts, budgets, outcomes, and selection decisions. Separate setup errors from reproducible failures of the method under specified conditions. If stability or feasibility is the question, define how divergence, timeouts, or memory exhaustion count before testing. Never infer a completed quality score from a failed run. For many variants selected on one validation set, reserve untouched data for any claim of generalization.
 
 Give a compact run plan with configurations, costs, and the contrast each buys. Put the first decision-changing test first. Describe what to do after a win, a loss, or an inconclusive result, including when to stop. If the budget cannot support the desired inference, narrow the inference. Planning does not authorize launching jobs.
 
