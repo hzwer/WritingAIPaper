@@ -8,7 +8,7 @@ Author: [hzwer](https://github.com/hzwer), [DingXiaoH](https://github.com/DingXi
 
 ## Research and writing skills
 
-**Not sure what to do next?** Give [Research loop](skills/research-loop.md) your current goal, latest evidence, and remaining budget. It helps decide whether to run another test, change the question, or stop. See the [hypothetical example and related AutoResearch projects](ResearchLoop.md).
+**Not sure what to do next?** Give [Research loop](skills/research-loop.md) your current goal, latest evidence, and remaining budget. It helps decide whether to run another test, change the question, or stop.
 
 **Already know the task?** Pick one specialist below. Open the linked Markdown file, copy its instructions into your assistant, and add the material you want it to work on. For assistants that load `SKILL.md`, copy the whole file (including the header) to `<skills-directory>/<skill-name>/SKILL.md`. Only share drafts and reviews where confidentiality and venue rules permit.
 
