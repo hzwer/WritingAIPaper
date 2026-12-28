@@ -1,6 +1,6 @@
 # Writing AI Conference Papers
 
-English · [简体中文](README.zh-CN.md)
+English · [简体中文](README.zh-CN.md) · [中文指南：AI 科研 skill](AutoResearch.zh-CN.md)
 
 **[Read the original handbook](Handbook.md)** by [hzwer](https://github.com/hzwer) and [DingXiaoH](https://github.com/DingXiaoH) · [Skills for AutoResearch](#research-and-writing-skills) · [Common experimental pitfalls](NotGoodIdeas.md)
 
@@ -34,7 +34,7 @@ Then use the handbook's [Consider Defensibility](Handbook.md#consider-defensibil
 
 ## Research and writing skills
 
-Pick the task you need. These 13 skills are standalone Markdown files in English. Use one in a reading group, with your own draft, or at the relevant step of an existing AutoResearch workflow.
+Pick the task you need. These 17 skills are standalone Markdown files in English. Use one in a reading group, with your own draft, or at the relevant step of an existing AutoResearch workflow.
 
 ### Reading papers and finding new directions
 
@@ -42,6 +42,7 @@ Pick the task you need. These 13 skills are standalone Markdown files in English
 | --- | --- | --- |
 | [Paper Reading](skills/paper-reading.md) | You want to understand a paper. | Reconstruct the key idea and walk me through the evidence. Which interpretation goes too far? |
 | [Research Insight](skills/research-insight.md) | You are deciding whether to build on it. | What is still worth borrowing today? Which assumption might break, and how could we test it? |
+| [Novelty Check](skills/novelty-check.md) | You need to check a priority claim. | Which earlier result comes closest, even under different terminology? What remains distinct? |
 
 ### Choosing a problem and running experiments
 
@@ -51,6 +52,8 @@ Pick the task you need. These 13 skills are standalone Markdown files in English
 | [Research Idea Review](skills/research-idea-review.md) | A proposal, closest prior work, and constraints | What is genuinely new, and which assumption should we test first? |
 | [Rough First Draft](skills/rough-first-draft.md) | Notes, planned comparisons, and partial results | Draft the argument now. Even if every experiment works, what would remain unproven? |
 | [Experiment Design](skills/experiment-design.md) | Hypotheses, available checkpoints, and a budget | Which comparison would distinguish the explanations at the lowest cost? |
+| [Experiment Audit](skills/experiment-audit.md) | Reported numbers, run IDs, code, data splits, and logs | Can we trace each number back to the evaluation that produced it? |
+| [Research Discovery](skills/research-discovery.md) | Trial history, including failed and discarded variants | What pattern did the leaderboard hide, and what fresh test could disprove it? |
 | [Claim–Evidence Check](skills/claim-evidence-check.md) | Claims, tables, protocols, and selection history | Trace each claim to its evidence. What wording can we defend? |
 | [Early Stopping](skills/early-stopping.md) | Original goals, trial history, and remaining resources | Is the next experiment worth more than the best alternative use of that budget? |
 
@@ -59,6 +62,7 @@ Pick the task you need. These 13 skills are standalone Markdown files in English
 | Skill | What to ask your agent | Read the reasoning |
 | --- | --- | --- |
 | [AI Paper Review](skills/ai-paper-review.md) | What is the strongest defensible contribution? Which objection matters most, and can we resolve it without new experiments? | [Shorten Confusion Time](Handbook.md#shorten-confusion-time) |
+| [Citation Check](skills/citation-check.md) | Verify each reference and whether the cited version supports the sentence that uses it. | [Describe the Related Work](Handbook.md#describe-the-related-work) |
 | [Reduce AI Tone](skills/reduce-ai-tone.md) | Mark sentences that add nothing. Keep my voice and technical qualifications. | [Enhance Logical Strength](Handbook.md#enhance-logical-strength) |
 | [Paper Compression](skills/paper-compression.md) | Meet the length limit without losing the comparison, assumptions, or exceptions. | [Increase Information Density](Handbook.md#increase-information-density) |
 | [Deadline Check](skills/deadline-check.md) | Check the final PDF and submission details against this year's venue rules. What remains unchecked? | [Checklist for the Last Few Hours](Handbook.md#checklist-for-the-last-few-hours) |

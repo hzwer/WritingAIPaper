@@ -2,6 +2,10 @@
 
 [English](README.md) · 简体中文
 
+中文指南 · **[AI 科研 skill：给你的 AutoResearch 系统查漏补缺](AutoResearch.zh-CN.md)**
+
+从研读文献到投稿回复，按研究阶段介绍 17 个 Skill 的用途、所需材料和判断依据。
+
 **[阅读英文原版手册](Handbook.md)** · 作者：[hzwer](https://github.com/hzwer)、[DingXiaoH](https://github.com/DingXiaoH) · [AI 科研与写作 Skills](#ai-科研与写作-skills) · [常见实验误区](NotGoodIdeas.md)
 
 > 比起性能提升，更重要的是发现新现象、分享新想法。
@@ -34,7 +38,7 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 
 ## AI 科研与写作 Skills
 
-以下 13 个 Skill 都是独立的英文 Markdown 文件。无论是准备组会、评审论文，还是完善已有的 AutoResearch 流程，都可以按需选用。
+以下 17 个 Skill 都是独立的英文 Markdown 文件。无论是准备组会、评审论文，还是完善已有的 AutoResearch 流程，都可以按需选用。
 
 ### 研读论文与提炼研究启发
 
@@ -42,6 +46,7 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 | --- | --- | --- |
 | [Paper Reading · 论文研读](skills/paper-reading.md) | 理解论文的核心思路和技术细节 | 哪一步最关键？如何解读决定性证据？哪些解释超出了证据范围？ |
 | [Research Insight · 研究启发](skills/research-insight.md) | 决定是否跟进已有工作 | 今天还有什么值得借鉴？迁移时哪个假设最可能失效？怎样验证？ |
+| [Novelty Check · 研究查新](skills/novelty-check.md) | 判断一项贡献是否已有先例 | 换一套术语，前人是否已做过？与最接近的工作相比还剩什么增量？ |
 
 ### 选题与实验
 
@@ -51,6 +56,8 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 | [Research Idea Review · 选题评审](skills/research-idea-review.md) | 研究方案、最接近的已有工作、资源限制 | 真正的增量在哪里？哪个前提应该最先验证？ |
 | [Rough First Draft · 研究初稿](skills/rough-first-draft.md) | 研究笔记、计划中的对照、已有结果 | 先写一版短稿。即使实验全部符合预期，哪些结论仍然站不住脚？ |
 | [Experiment Design · 实验设计](skills/experiment-design.md) | 候选假设、可用的 checkpoint、预算 | 哪组对照能以最低成本区分几种解释？ |
+| [Experiment Audit · 实验核查](skills/experiment-audit.md) | 报告数值、运行编号、代码、数据划分、日志 | 能否从表格里的数字追溯到实际执行的评测？ |
+| [Research Discovery · 发现新现象](skills/research-discovery.md) | 包含失败和淘汰方案的实验记录 | 排名掩盖了什么现象？用什么新实验可以推翻它？ |
 | [Claim–Evidence Check · 证据核查](skills/claim-evidence-check.md) | 论文主张、图表、实验设置、方案筛选记录 | 每条主张对应什么证据？现有结果最多能支持什么说法？ |
 | [Early Stopping · 研究止损](skills/early-stopping.md) | 最初目标、历次尝试、剩余资源 | 同样的预算，继续做下一组实验，还是投入其他方向更值得？ |
 
@@ -59,6 +66,7 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 | Skill | 可以直接交给 Agent 的任务 | 手册相关章节 |
 | --- | --- | --- |
 | [AI Paper Review · 论文评审](skills/ai-paper-review.md) | 论文最站得住脚的贡献是什么？最关键的质疑能否在不补实验的情况下解决？ | [缩短读者困惑的时间](Handbook.md#shorten-confusion-time) |
+| [Citation Check · 引用核查](skills/citation-check.md) | 核对文献信息，并确认被引版本是否支持引用它的那句话。 | [描述相关工作](Handbook.md#describe-the-related-work) |
 | [Reduce AI Tone · 减少 AI 腔](skills/reduce-ai-tone.md) | 标出删掉也不损失信息的句子，保留作者的语气和必要的技术限定。 | [加强论证逻辑](Handbook.md#enhance-logical-strength) |
 | [Paper Compression · 压缩篇幅](skills/paper-compression.md) | 在篇幅限制内保留关键对照、前提和例外。 | [提高信息密度](Handbook.md#increase-information-density) |
 | [Deadline Check · 投稿前检查](skills/deadline-check.md) | 按今年的会议要求核对最终 PDF 和投稿信息，列出尚未核实的事项。 | [截稿前几小时的检查清单](Handbook.md#checklist-for-the-last-few-hours) |
