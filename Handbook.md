@@ -107,7 +107,7 @@ The part may not be included in the context of the introduction. A paper typical
 
 ***Take-away: The more prominent part, the more time you invest in it.***
 
-Next, we will mainly discuss the polishing of the details. At present, AI assistants like [ChatGPT](https://chatgpt.com) and [Claude](https://www.anthropic.com/news/claude-3-5-sonnet) can easily help authors address the basic issues in English writing. We also recommend that authors in the Chinese region use [跃问](https://yuewen.cn/chats/new) or [豆包](https://www.doubao.com/chat/). You can have the AI generate multiple versions and choose the most suitable one. When utilizing these tools, remember that prioritize clarity over style.
+Next, we will mainly discuss the polishing of the details. At present, AI assistants like [ChatGPT](https://chatgpt.com) and [Claude](https://www.anthropic.com/news/claude-3-5-sonnet) can easily help authors address the basic issues in English writing. We also recommend that authors in the Chinese region use [stepfun](https://studio.stepfun.com) or [豆包](https://www.doubao.com/chat/). You can have the AI generate multiple versions and choose the most suitable one. When utilizing these tools, remember that prioritize clarity over style.
 
 Let's move on to discuss the issues that are not easy to handle automatically. We will measure the readability of papers using the following concepts: logical strength, defensibility, confusion time, and information density. Based on these concepts, some practical suggestions and techniques are described to improve the readability.
 
