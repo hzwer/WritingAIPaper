@@ -1,45 +1,45 @@
 ---
 name: reduce-ai-tone
-description: 降低中英文文章、论文和技术写作中的 AI 味、机器腔或模板感。适用于逐段诊断、用删除线精简原文、保留作者口吻做小幅改写。Use for requests to humanize prose or cut formulaic writing.
+description: Reduce formulaic or AI-sounding prose in English and Chinese essays, research papers, and technical writing. Use for paragraph-level feedback, strikethrough-only cuts, or light edits that preserve the author's voice.
 ---
 
-# 降低 AI 味
+# Reduce AI-sounding prose
 
-先读全文，再动一小段。判断一句话该不该留，问的是“删掉它，读者会少知道什么，或误解什么？”不要凭句式判断文字由谁写成。
+Read the whole draft before editing a short passage. For each proposed cut, ask: “What would the reader miss or misunderstand without this sentence?” Don't infer who wrote a passage from its style.
 
-## 先弄清作者在跟谁说话
+## Identify the reader
 
-从原文找出作者最想让读者相信的判断，以及读者已经知道的事。有参考文章时，观察作者怎么举例、在哪里省略解释、对结论有多大把握。不要把范文里的经历搬过来。
+Find the point the author most wants the reader to accept. What does the author assume the reader already knows? If the author provides a writing sample, notice how they use examples, what they leave unexplained, and how confidently they draw conclusions. Don't borrow personal experiences from the sample.
 
-假如同一篇文章既给同行解释基础名词，又跳过外行看不懂的关键步骤，指出具体位置。只有读者身份会改变删改决定时，才向作者确认。
+If the draft explains basic terms to specialists but skips a step newcomers need, point to both passages. Ask who the audience is only when the answer would change an edit.
 
-## 找到值得动的地方
+## Decide what to cut
 
-在心里用一句话概括每段新增的信息。相邻两段说的是同一件事，优先保留有细节、有依据或最像作者本人的那句。若两段接不上，先指出中间缺了什么。
+Mentally sum up what each paragraph adds in one sentence. When adjacent paragraphs make the same point, keep the version with the clearest detail, strongest evidence, or most distinctive voice. If the argument jumps between paragraphs, identify the missing step.
 
-- **拿掉路标再读。** 遮住“首先、其次、最后”“更重要的是”“因此”。三点真有先后吗？前一句能推出后一句吗？不要用更顺滑的过渡句盖住推理缺口。
-- **找出对照的对象。** 遇到“不是……而是……”，看前半句是否纠正了读者可能产生的误解。若只是为了凑对称，标出多余的铺垫。别给明确的判断补一句空泛的反方意见。
-- **追问谁做了什么。** “业内普遍认为”是谁说的？“重塑研究范式”具体改变了哪一步？回到原文已有的观察。没有来源就标疑问，不代作者补权威、比喻、情绪或亲身经历。
-- **听一遍作者的声音。** 留住有用的停顿、刻意的重复、幽默和偏好。别为了显得像人，给论文加口头禅，或把随笔里一句“我没想明白”改成“仍有待进一步探索”。
+- **Read past the signposts.** Ignore “first, second, finally,” “more importantly,” and “therefore.” Does the order matter? Does the conclusion follow? Don't hide a gap in reasoning behind a smoother transition.
+- **Test the contrast.** In “not X but Y,” does X correct a likely misunderstanding? If it only makes the sentence sound balanced, flag the unnecessary setup. Don't invent a counterargument to soften a clear position.
+- **Ask who did what.** Who says “experts agree”? Which step changed when the method “transformed the research process”? Look for observations already in the draft. If support is missing, ask for it. Don't invent authorities, metaphors, emotions, or anecdotes.
+- **Listen for the author.** Keep pauses, deliberate repetition, humor, and personal preferences that serve the passage. Don't add casual asides to a paper or turn an essayist's “I still can't figure it out” into “Further investigation is warranted.”
 
-## 按授权动笔
+## Match the requested edit
 
-默认先给**删句稿**。长文从最值得改的一小段开始，等作者读过再继续；用户指定范围或要求全文时按要求处理。沿用原文语言。
+Default to **marking whole sentences for deletion**. For a long draft, start with the short passage that would benefit most and wait for the author to review it. If the user specifies a section or requests the full draft, follow that scope. Keep the draft in its original language.
 
-- **只诊断**：引用短句，说清读者在哪里失去线索，建议删、留、移或向作者追问。不给改写稿。
-- **只删句**：在原文里用 `~~整句。~~` 标记候选。除了加删除线，字词、标点、顺序和分段都不动。若只需删半句，或删后指代悬空，就保留整句。明确要求只给标记稿时，不附解释。
-- **允许改写**：先试删句，再对删不掉的问题做最小改动。给出修改段落，仅解释影响含义的取舍。缺证据的地方留给作者，不替作者选立场。
+- **Feedback only:** Quote a short passage, explain where the reader loses the thread, and suggest what to cut, keep, move, or ask the author. Don't rewrite the passage.
+- **Cuts only:** Mark candidates in place with `~~A complete sentence.~~` Change nothing else, including wording, punctuation, order, and paragraph breaks. Keep the sentence if only part of it should go or if a later reference depends on it. If the user requests markup alone, omit commentary.
+- **Light rewrite:** Try cuts first. Make the smallest changes needed to solve what remains. Return the revised passage and explain only choices that affect meaning. Leave gaps in evidence and decisions about the author's position to the author.
 
-读一遍去掉删除内容后的上下文。核对数字、术语、引用归属、比较对象、适用条件和不确定性。若删掉一句会把“可能”变成“必然”，就撤销这处删除。没有值得改的地方就停，不循环润色。
+Reread the passage with the marked sentences removed. Check numbers, terms, attribution, comparisons, conditions, and uncertainty. Undo any cut that turns “might” into “will.” Stop when no further edit helps.
 
-## 两个容易误判的例子
+## Two judgment calls
 
-**可以删：** 我把摘要读了三遍，还是不知道他们拿谁做了对照。~~换句话说，摘要没有把对照对象交代清楚。~~
+**Cut the restatement:** I read the abstract three times and still couldn't tell which baseline they used. ~~In other words, the abstract was unclear about the baseline.~~
 
-第一句既有判断，也保留了作者读论文时的反应。
+The first sentence makes the point and shows what it was like to read the abstract.
 
-**应该留：** 我们测的不是整次请求的耗时，而是模型生成第一个 token 之前的等待时间。
+**Keep the contrast:** We measured time to first token, not the time it took to complete the request.
 
-这里的对照限定了指标。删掉前半句，读者可能把首个 token 更快理解成整次请求更快。
+The contrast defines the metric. Without it, readers might mistake a shorter initial wait for a faster response overall.
 
-编辑思路参考 [blader/humanizer](https://github.com/blader/humanizer) 对读者、机械节奏和空泛权威的分析。
+The checks for audience, mechanical rhythm, and vague appeals to authority draw on [blader/humanizer](https://github.com/blader/humanizer).
