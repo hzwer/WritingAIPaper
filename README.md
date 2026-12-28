@@ -1,5 +1,7 @@
 # Writing AI Conference Papers
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 English · [简体中文](README.zh-CN.md) · [中文版 Skills](skills-CN/) · [中文指南：AI 科研 skills](AutoResearch.zh-CN.md)
 
 **[Read the original handbook](Handbook.md)** by [hzwer](https://github.com/hzwer) and [DingXiaoH](https://github.com/DingXiaoH) · [Skills for AutoResearch](#research-and-writing-skills) · [Common experimental pitfalls](NotGoodIdeas.md)
@@ -84,3 +86,7 @@ When information is missing, check relevant sources you are authorized to inspec
 - **In an agent that discovers `SKILL.md`:** Copy the entire file, including its header, to `<skills-directory>/<skill-name>/SKILL.md`. For example, `skills/research-taste.md` becomes `<skills-directory>/research-taste/SKILL.md`.
 
 Only share manuscripts, reviews, and experiment records where confidentiality and venue policies permit.
+
+## License
+
+The entire repository, including the handbook, articles, and skills, is licensed under the [MIT License](LICENSE).

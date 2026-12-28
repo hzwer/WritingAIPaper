@@ -1,5 +1,7 @@
 # AI 会议论文写作指南
 
+[![许可证：MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 [English](README.md) · 简体中文
 
 中文指南 · **[AI 科研 skills](AutoResearch.zh-CN.md)**
@@ -88,3 +90,7 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 - **使用支持 `SKILL.md` 的 Agent：** 将整个文件连同开头的名称和描述保存到 `<技能目录>/<技能名>/SKILL.md`。例如，将 `skills-CN/research-taste.md` 保存为 `<技能目录>/research-taste/SKILL.md`。中英文版的技能名相同，安装时二选一即可。
 
 向 AI 提供稿件、审稿意见和实验记录前，请先确认保密要求和会议政策允许这样使用。
+
+## 许可证
+
+本仓库的全部内容，包括手册、文章和 Skills，均采用 [MIT 许可证](LICENSE)。
