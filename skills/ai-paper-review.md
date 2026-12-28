@@ -1,11 +1,11 @@
 ---
 name: ai-paper-review
-description: Review an AI manuscript for contribution, evidence, and readability, or critically read a paper to decide what to reproduce, adapt, or investigate next. Use for an overall judgment rather than a claim-by-claim audit.
+description: Review an AI manuscript or revision for contribution, validity, and readability. Use for peer review or pre-submission feedback, not for teaching a published paper or selecting follow-up projects.
 ---
 
 # Review an AI paper
 
-Match the review to the reader's decision. **For authors**, identify what a first-time reader will understand, doubt, or miss, using the [handbook](https://github.com/hzwer/WritingAIPaper/blob/main/Handbook.md). **For researchers reading a paper**, explain what they can learn and whether to build on it. Use the relevant sections below, not a fixed questionnaire. For an excerpt or extracted PDF, distinguish “not visible here” from “missing from the paper.”
+Assess the manuscript a reader actually receives, using the [handbook](https://github.com/hzwer/WritingAIPaper/blob/main/Handbook.md). Keep the author's private explanations separate from what the text communicates. For an excerpt or extracted PDF, distinguish “not visible here” from “missing from the paper.” Follow the requested review scope and venue criteria.
 
 ## Find the core idea
 
@@ -21,13 +21,13 @@ Find the result, proof step, or comparison whose removal would most change your 
 
 Separate the demonstrated result from the authors' explanation and your own extrapolation. Match the standard of evidence to the claim. A controlled comparison can establish that a training recipe works in the tested setting without explaining which component caused the gain. If the mechanism is unproven, narrow that claim and say what still stands.
 
-## For researchers: decide what to carry forward
+## Check the objection before asking for more work
 
-Judge the original contribution against what was available then. For a decision today, compare it with the strongest practical alternative under the reader's constraints. Later work may change what is worth reproducing without changing what the paper established. If current evidence is unavailable, leave that comparison open.
+A simple, inexpensive change with reliable gains across genuinely different settings can be a major contribution. Check the comparisons and scope rather than demanding complexity or a theory of why it works. If the authors claim to have established a mechanism, evaluate that additional claim separately.
 
-Recommend whether to reproduce the approach, extend it, borrow one design choice, cite the result, or move on. Name the specific part worth taking, where to find it, the first assumption likely to break in transfer, and a simpler alternative. If nothing transfers, explain why. Don't invent a target project.
+When a result contradicts extensive prior evidence, ask whether the new protocol can recover the earlier effect under its original conditions. Check implementation, tuning, training regime, and changes to the baseline. Identify a condition that could reconcile both results. A failed reproduction alone does not invalidate a body of work; its reputation does not invalidate the new result either.
 
-If a follow-up is warranted, propose one test of a mechanism or boundary: what to vary, what to hold fixed, and what either outcome would teach. Say what would reverse the recommendation. Don't add a writing critique unless requested.
+Before raising a major concern, look for the strongest answer already in the paper or supplied supplement. Withdraw the objection if answered. If the answer is buried, point to it and ask for better placement. Request an experiment only when you can say which plausible outcome would change your judgment.
 
 ## For authors: read the draft in order
 

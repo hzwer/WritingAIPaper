@@ -10,7 +10,7 @@
 
 AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天就有人刷掉了这个分数，读者还能从你的论文里学到什么？**
 
-[写作手册](Handbook.md)讨论了如何提炼一项工作的贡献、组织论证，让读者看懂你的发现。下面的 11 个 Skill 把这些问题提前到选题和实验阶段，供大家给自己的 AutoResearch 系统查漏补缺。
+[写作手册](Handbook.md)讨论了如何提炼一项工作的贡献、组织论证，让读者看懂你的发现。下面的 Skill 把这些问题提前到选题和实验阶段，供大家给自己的 AutoResearch 系统查漏补缺。
 
 ## 抽到一个好结果，只是有了条研究线索
 
@@ -34,7 +34,14 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 
 ## AI 科研与写作 Skills
 
-每个 Skill 都是一份独立的 Markdown 文件。沿用现有流程，缺哪一项就用哪一项，无需更换框架或按顺序执行。
+以下 13 个 Skill 都是独立的英文 Markdown 文件。无论是准备组会、评审论文，还是完善已有的 AutoResearch 流程，都可以按需选用。
+
+### 研读论文与提炼研究启发
+
+| Skill | 适用场景 | 希望回答的问题 |
+| --- | --- | --- |
+| [Paper Reading · 论文研读](skills/paper-reading.md) | 理解论文的核心思路和技术细节 | 哪一步最关键？如何解读决定性证据？哪些解释超出了证据范围？ |
+| [Research Insight · 研究启发](skills/research-insight.md) | 决定是否跟进已有工作 | 今天还有什么值得借鉴？迁移时哪个假设最可能失效？怎样验证？ |
 
 ### 选题与实验
 
@@ -51,18 +58,11 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 
 | Skill | 可以直接交给 Agent 的任务 | 手册相关章节 |
 | --- | --- | --- |
-| [AI Paper Review · 论文评审与研读](skills/ai-paper-review.md) | 论文证明了什么？作为作者，哪里需要改？作为研究者，哪些部分值得沿用？ | [缩短读者困惑的时间](Handbook.md#shorten-confusion-time) |
+| [AI Paper Review · 论文评审](skills/ai-paper-review.md) | 论文最站得住脚的贡献是什么？最关键的质疑能否在不补实验的情况下解决？ | [缩短读者困惑的时间](Handbook.md#shorten-confusion-time) |
 | [Reduce AI Tone · 减少 AI 腔](skills/reduce-ai-tone.md) | 标出删掉也不损失信息的句子，保留作者的语气和必要的技术限定。 | [加强论证逻辑](Handbook.md#enhance-logical-strength) |
 | [Paper Compression · 压缩篇幅](skills/paper-compression.md) | 在篇幅限制内保留关键对照、前提和例外。 | [提高信息密度](Handbook.md#increase-information-density) |
 | [Deadline Check · 投稿前检查](skills/deadline-check.md) | 按今年的会议要求核对最终 PDF 和投稿信息，列出尚未核实的事项。 | [截稿前几小时的检查清单](Handbook.md#checklist-for-the-last-few-hours) |
 | [Rebuttal · 回复审稿意见](skills/rebuttal.md) | 哪些质疑会动摇主要结论？在规定篇幅内起草回复。 | [常见负面审稿意见](Handbook.md#common-negative-review-comments) |
-
-### 同一篇论文，两种读法
-
-把论文交给 [AI Paper Review](skills/ai-paper-review.md)，有条件的话附上最接近的相关工作。根据目的选择一种问法：
-
-- **投稿前审自己的稿子：** 摘要承诺了什么？哪组对照最关键？即使提出的解释不成立，还有什么贡献站得住脚？请区分改写能解决的问题和需要补证据的问题。
-- **决定是否跟进一篇论文：** 相比当时已有的方案，它解决了什么问题？放到今天，还有什么值得沿用？在我的研究条件下，哪个假设最容易失效？什么实验结果会让你改变建议？
 
 ## 如何使用
 

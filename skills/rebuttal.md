@@ -25,4 +25,10 @@ If a reviewer disputes a number, first reconstruct both readings using the same 
 
 When a reviewer asks whether the method can do something the authors consider obvious, distinguish “easy to implement” from “shown to work.” If untested, say so. Keep a promising follow-up question separate from the response unless the authors have evidence they can report.
 
+## Check across replies
+
+Read the answers to different reviewers side by side. Check that they describe the same primary contribution, evaluation split, baseline, and scope. If one answer concedes a limitation, make sure another does not rely on the original stronger claim. Resolve apparent conflicts by naming the conditions under which each statement holds.
+
+When reviewers request incompatible changes, identify their shared concern before choosing a response. A request for a simpler explanation and a request for implementation detail may both reflect an undefined operation. Give the shortest precise definition first, then point to details already in the submission.
+
 Check the final draft against every question and the applicable limit. Report any unanswered items separately. If the platform's counting convention is unavailable, label the count as approximate.

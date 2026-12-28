@@ -34,7 +34,14 @@ Then use the handbook's [Consider Defensibility](Handbook.md#consider-defensibil
 
 ## Research and writing skills
 
-Pick the check your existing workflow is missing. Each skill is a standalone Markdown file. No new framework or fixed sequence is required.
+Pick the task you need. These 13 skills are standalone Markdown files in English. Use one in a reading group, with your own draft, or at the relevant step of an existing AutoResearch workflow.
+
+### Reading papers and finding new directions
+
+| Skill | When to use it | What to ask for |
+| --- | --- | --- |
+| [Paper Reading](skills/paper-reading.md) | You want to understand a paper. | Reconstruct the key idea and walk me through the evidence. Which interpretation goes too far? |
+| [Research Insight](skills/research-insight.md) | You are deciding whether to build on it. | What is still worth borrowing today? Which assumption might break, and how could we test it? |
 
 ### Choosing a problem and running experiments
 
@@ -51,18 +58,11 @@ Pick the check your existing workflow is missing. Each skill is a standalone Mar
 
 | Skill | What to ask your agent | Read the reasoning |
 | --- | --- | --- |
-| [AI Paper Review](skills/ai-paper-review.md) | What did this paper establish? What should I revise as an author or build on as a researcher? | [Shorten Confusion Time](Handbook.md#shorten-confusion-time) |
+| [AI Paper Review](skills/ai-paper-review.md) | What is the strongest defensible contribution? Which objection matters most, and can we resolve it without new experiments? | [Shorten Confusion Time](Handbook.md#shorten-confusion-time) |
 | [Reduce AI Tone](skills/reduce-ai-tone.md) | Mark sentences that add nothing. Keep my voice and technical qualifications. | [Enhance Logical Strength](Handbook.md#enhance-logical-strength) |
 | [Paper Compression](skills/paper-compression.md) | Meet the length limit without losing the comparison, assumptions, or exceptions. | [Increase Information Density](Handbook.md#increase-information-density) |
 | [Deadline Check](skills/deadline-check.md) | Check the final PDF and submission details against this year's venue rules. What remains unchecked? | [Checklist for the Last Few Hours](Handbook.md#checklist-for-the-last-few-hours) |
 | [Rebuttal](skills/rebuttal.md) | Which objections threaten the main result? Draft answers within the response limit. | [Common Negative Review Comments](Handbook.md#common-negative-review-comments) |
-
-### Two ways to review a paper
-
-Use [AI Paper Review](skills/ai-paper-review.md) with the manuscript and, when available, the closest related work. Choose the question that fits your goal:
-
-- **Before submission:** What does the abstract promise? Identify the comparison that matters most. If the proposed explanation is wrong, which contribution still stands? Separate edits from missing evidence.
-- **Before building on a paper:** What did it establish relative to the alternatives at the time? What, if anything, is worth reusing today? Name the assumption most likely to fail in my setting and one test that would change your recommendation.
 
 ## Using a skill
 

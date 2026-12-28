@@ -17,6 +17,10 @@ If the user supplied only fragments, use the smallest explicit assumptions that 
 
 ## Read across the seams
 
+Read the proposed results table before revising the abstract. Check that each column has a unit, each comparison has a baseline, and the conditions needed to interpret the main contrast are visible. If the only rows are variants of the proposed method, ask whether any row can establish the claimed improvement over existing practice.
+
+Try writing the conclusion under two possible outcomes: the intervention works as expected, or the simplest alternative matches it. If both versions make the same claim, the planned experiment does not decide that claim. Change the comparison or narrow the question. Keep this exercise separate from reported results.
+
 Use the first sentence you can't honestly finish as a research prompt. “Unlike prior work…” may require reading the closest paper; “the gain comes from…” may require a control. Show the gap in the draft, then name the smallest check that would let the author fill it or drop the claim.
 
 Check whether the comparison answers the question in the title and whether the measured output matters to the intended user. Name the mismatch that would force the biggest rewrite. Leave cosmetic work alone.
