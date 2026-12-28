@@ -1,0 +1,21 @@
+---
+name: deadline-check
+description: Triage final conference submission risks in the last hours before a deadline. Check the actual PDF, files, and submission metadata against the applicable rules, not the paper's research merits.
+---
+
+# Check the submission that will actually be reviewed
+
+Identify the venue, year, track, submission stage, exact deadline with time zone, and time remaining. Distinguish registration, paper, and supplementary deadlines. Prefer the current official instructions and portal notices. Flag missing or conflicting rules instead of assuming another conference's policy.
+
+## Protect the submission window
+
+Reserve time for upload, processing, and readback. If time is short, check blockers first and defer cosmetic edits. Preserve the last known good artifact. A request to check is not permission to upload, replace, or submit.
+
+- **Eligibility:** Check registration status, required fields, declarations, author list and order, conflicts, and required files where visible. Compare the portal title and abstract to the intended version.
+- **Compliance:** Check page boundaries and exclusions, template, file type and size, required sections, and supplement rules. For anonymous review, inspect visible text, acknowledgments, links, file names, and document metadata when available. Distinguish portal-only author details from the reviewer-facing PDF.
+- **Rendered artifact:** Open the intended final PDF, not just the source. Check the first and last pages, clipped figures, missing glyphs, unresolved citations or references, draft notes, and accidental blank pages. If results changed late, compare the headline number and its scope in the abstract, table, and portal. After a rebuild, recheck affected pages and total length.
+- **Confirmation:** If an upload already exists, compare the portal copy or preview to the intended artifact. Verify the status and receipt if available. A local build or file selection does not establish submission.
+
+## Give a time-ordered handoff
+
+Lead with confirmed blockers, then unresolved checks that require the author, then optional fixes only if time permits. For each give the rule or risk, observed evidence, location, and next action. Mark unavailable artifacts **unchecked**. If only LaTeX is supplied, report source findings without clearing the PDF or portal.

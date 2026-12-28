@@ -6,6 +6,31 @@ Author: [hzwer](https://github.com/hzwer), [DingXiaoH](https://github.com/DingXi
 
 **Abstract.** *Crafting a research manuscript can pose significant challenges for novices, particularly when time is scarce before the deadline and the authors lack experience in academic submissions. An ill-prepared manuscript can be a source of distress for both collaborators and readers, frequently leading to rejection or necessitating substantial revisions. In this article, we'll share some tips for beginners who want to write AI conference papers. Our goal is for this article to be a guide for beginners, making it easier to share academic achievements.*
 
+## Research and writing skills
+
+**Not sure what to do next?** Give [Research loop](skills/research-loop.md) your current goal, latest evidence, and remaining budget. It helps decide whether to run another test, change the question, or stop. See [why more wins can mean a worse average](ResearchLoop.md#a-real-example-more-wins-worse-mean) or [related AutoResearch projects](ResearchLoop.md#related-work-and-design-choices).
+
+**Already know the task?** Pick one specialist below. Open the linked Markdown file, copy its instructions into your assistant, and add the material you want it to work on. For assistants that load `SKILL.md`, copy the whole file (including the header) to `<skills-directory>/<skill-name>/SKILL.md`. Only share drafts and reviews where confidentiality and venue rules permit.
+
+| Task | Example request |
+| --- | --- |
+| [Research taste](skills/research-taste.md) | Our scores improved but editors turned the feature off. What question are we missing? |
+| [Research idea review](skills/research-idea-review.md) | If I solved this tomorrow, who would care? If it took six months, would they still care? |
+| [Rough first draft](skills/rough-first-draft.md) | Turn my notes into a whole paper in miniature. Mark the missing evidence and give me one question for my collaborator. |
+| [Experiment design](skills/experiment-design.md) | I have one run left. How can I tell whether the gain came from the sampler or the extra tokens? |
+| [Early stopping](skills/early-stopping.md) | Given these pilot results and one week left, should we keep going, pivot, pause, or stop? |
+| [AI paper review](skills/ai-paper-review.md) | Read my draft as a first-time reader. Where does the contribution become unclear? |
+| [Claim–evidence check](skills/claim-evidence-check.md) | Check each claim in my abstract against Tables 1–3. Quote the exact cells and suggest defensible wording. |
+| [Reduce AI tone](skills/reduce-ai-tone.md) | Mark redundant sentences with strikethrough. Keep my wording and paragraph breaks. |
+| [Paper compression](skills/paper-compression.md) | Cut this abstract to 150 words without losing the baseline, budget, or main limitation. |
+| [Deadline check](skills/deadline-check.md) | I have 40 minutes. Check this PDF against the attached rules and list blockers first. |
+| [Rebuttal](skills/rebuttal.md) | Group the reviewers' concerns and draft a 500-word response using only the supplied results. |
+
+**Example: one result, two different tasks.** Suppose a draft says “Our system is twice as fast,” but Table 3 only reports forward-pass latency: 20 ms for the baseline and 10 ms for our model.
+
+- **Claim–evidence check:** “Our model halves forward-pass latency relative to the baseline (10 vs. 20 ms).” The table does not measure the whole system.
+- **Experiment design:** To test the original claim, time both systems from request arrival to completed output on the same hardware and workload, including preprocessing and postprocessing.
+
 ## Introduction
 
 > **Background.** The GPU cluster has been running for half a year, and you feel that the results are already significant. You realize that the deadline for an upcoming conference is less than a month away, yet you have only written some course assignment reports. How far in advance should the first draft be completed to avoid missing the deadline? What distinguishes a good research paper from a bad one? What should be done before starting to write? These questions plague you like a nightmare, leaving you staring at the blank Overleaf homepage. Luckily, this article is written for you. 

@@ -1,6 +1,6 @@
 ---
 name: ai-paper-review
-description: Review an AI research manuscript or excerpt for a clear contribution, defensible claims, and readability. Use for pre-submission feedback, claim–evidence checks, or targeted revisions of research prose.
+description: Give an integrated review of an AI manuscript or excerpt for contribution, argument, and readability. Use for a reader's assessment of the draft rather than a claim-by-claim evidence audit.
 ---
 
 # Review an AI paper
@@ -15,7 +15,7 @@ State the problem, the proposed change, and the result that matters in one sente
 
 For each central claim, locate the strongest supporting result, proof, or citation. Check whether it covers the stated population, baseline, metric, and conditions. Ask what else could explain the result, such as a larger training budget or a different evaluation protocol.
 
-Separate fixes the author can make in prose from those requiring new evidence. Offer the narrowest accurate wording before recommending another experiment.
+Separate fixes the author can make in prose from those requiring new evidence. Offer the narrowest accurate wording before recommending another experiment. Read that wording back against the title: if the contribution no longer holds, flag the change in scope rather than declaring the issue fixed.
 
 For example, if only forward-pass latency was measured, replace “Our system is twice as fast” with “On the tested hardware, our model halves forward-pass latency relative to [baseline].” Use the actual baseline and measured ratio from the draft; do not infer end-to-end speed.
 
@@ -26,5 +26,7 @@ For example, if only forward-pass latency was measured, replace “Our system is
 - **Check the argument.** When a conclusion does not follow, identify the missing premise rather than adding a transition word.
 
 ## Report the review
+
+On a revised draft, revisit the strongest earlier objection. Did new evidence resolve it, did a narrower claim remove it, or did the wording merely become more persuasive? If the earlier draft or feedback isn't available, don't invent a review history.
 
 Lead with the issue that most changes how a reader interprets the contribution. For each finding, give a location or short quote, explain the likely misreading, and propose a specific edit or evidence check. Keep optional style edits separate. If asked to rewrite, preserve technical notation, citations, numbers, and uncertainty; flag unresolved facts rather than inventing them.
