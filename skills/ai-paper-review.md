@@ -5,7 +5,7 @@ description: Give an integrated review of an AI manuscript or excerpt for contri
 
 # Review an AI paper
 
-Apply the principles of [Writing AI Conference Papers](https://github.com/hzwer/WritingAIPaper) to the supplied draft. Respect the requested scope. For an excerpt, distinguish “not shown here” from “missing from the paper.”
+Apply the principles of [Writing AI Conference Papers](https://github.com/hzwer/WritingAIPaper/blob/main/Handbook.md) to the supplied draft. Respect the requested scope. For an excerpt, distinguish “not shown here” from “missing from the paper.”
 
 ## Find the core idea
 
