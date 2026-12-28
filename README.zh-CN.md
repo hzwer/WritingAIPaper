@@ -1,0 +1,73 @@
+# AI 会议论文写作指南
+
+[English](README.md) · 简体中文
+
+**[阅读英文原版手册](Handbook.md)** · 作者：[hzwer](https://github.com/hzwer)、[DingXiaoH](https://github.com/DingXiaoH) · [AI 科研与写作 Skills](#ai-科研与写作-skills) · [常见实验误区](NotGoodIdeas.md)
+
+> 比起性能提升，更重要的是发现新现象、分享新想法。
+>
+> —— [手册：提炼核心想法](Handbook.md#find-the-core-idea)
+
+AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天就有人刷掉了这个分数，读者还能从你的论文里学到什么？**
+
+[写作手册](Handbook.md)讨论了如何提炼一项工作的贡献、组织论证，让读者看懂你的发现。下面的 11 个 Skill 把这些问题提前到选题和实验阶段，供大家给自己的 AutoResearch 系统查漏补缺。
+
+## 抽到一个好结果，只是有了条研究线索
+
+尝试的方案越多，越容易碰巧得到一个看起来很有说服力的结果。即使涨点纯属随机波动，AI 也能给表现最好的方案写出一套听起来很合理的解释。
+
+在给一项工作署名之前，至少要能用自己的话回答三个问题：
+
+- **为什么这个指标有价值？** 指标提高了，会改变谁的做法，或者改变我们对这个问题的什么认识？
+- **最相关的几篇论文究竟证明了什么？** 它们的结论依赖哪些前提？哪些对照实验让你信服？
+- **如果 AI 错了，你怎么知道？** 能否用没有参与方案筛选的独立证据，设计一项有可能推翻当前结论的验证？
+
+如果暂时答不上来，先读原论文、检查代码、复现关键对照。解释写得流畅与否，不能用来判断它的真假。
+
+## 下一轮实验前，先试试这样问
+
+把 [Experiment Design](skills/experiment-design.md) 的指令、训练曲线和实验配置交给 Agent：
+
+> 在当前训练预算下，我们的方法领先。它是用更少的计算量达到了同样的效果，还是在更大的训练预算下依然有优势？先看看已有的 checkpoint 能回答哪些问题。预算只够再跑一次，只有当结果可能改变论文结论时，才建议追加实验。
+
+再对照手册里[关于论证严谨性的讨论](Handbook.md#consider-defensibility)，检查 Agent 的回答。如果论文打算说「收敛更快」，读者能否看出比较时**固定的是什么**：训练步数、token 数、计算量，还是实际耗时？
+
+## AI 科研与写作 Skills
+
+每个 Skill 都是一份独立的 Markdown 文件。沿用现有流程，缺哪一项就用哪一项，无需更换框架或按顺序执行。
+
+### 选题与实验
+
+| Skill | 提供给 Agent 的材料 | 希望回答的问题 |
+| --- | --- | --- |
+| [Research Taste · 发现问题](skills/research-taste.md) | 反常现象、失败记录、不同解释 | 哪个现象最值得发展成研究问题？ |
+| [Research Idea Review · 选题评审](skills/research-idea-review.md) | 研究方案、最接近的已有工作、资源限制 | 真正的增量在哪里？哪个前提应该最先验证？ |
+| [Rough First Draft · 研究初稿](skills/rough-first-draft.md) | 研究笔记、计划中的对照、已有结果 | 先写一版短稿。即使实验全部符合预期，哪些结论仍然站不住脚？ |
+| [Experiment Design · 实验设计](skills/experiment-design.md) | 候选假设、可用的 checkpoint、预算 | 哪组对照能以最低成本区分几种解释？ |
+| [Claim–Evidence Check · 证据核查](skills/claim-evidence-check.md) | 论文主张、图表、实验设置、方案筛选记录 | 每条主张对应什么证据？现有结果最多能支持什么说法？ |
+| [Early Stopping · 研究止损](skills/early-stopping.md) | 最初目标、历次尝试、剩余资源 | 同样的预算，继续做下一组实验，还是投入其他方向更值得？ |
+
+### 写作、审稿与投稿
+
+| Skill | 可以直接交给 Agent 的任务 | 手册相关章节 |
+| --- | --- | --- |
+| [AI Paper Review · 论文评审与研读](skills/ai-paper-review.md) | 论文证明了什么？作为作者，哪里需要改？作为研究者，哪些部分值得沿用？ | [缩短读者困惑的时间](Handbook.md#shorten-confusion-time) |
+| [Reduce AI Tone · 减少 AI 腔](skills/reduce-ai-tone.md) | 标出删掉也不损失信息的句子，保留作者的语气和必要的技术限定。 | [加强论证逻辑](Handbook.md#enhance-logical-strength) |
+| [Paper Compression · 压缩篇幅](skills/paper-compression.md) | 在篇幅限制内保留关键对照、前提和例外。 | [提高信息密度](Handbook.md#increase-information-density) |
+| [Deadline Check · 投稿前检查](skills/deadline-check.md) | 按今年的会议要求核对最终 PDF 和投稿信息，列出尚未核实的事项。 | [截稿前几小时的检查清单](Handbook.md#checklist-for-the-last-few-hours) |
+| [Rebuttal · 回复审稿意见](skills/rebuttal.md) | 哪些质疑会动摇主要结论？在规定篇幅内起草回复。 | [常见负面审稿意见](Handbook.md#common-negative-review-comments) |
+
+### 同一篇论文，两种读法
+
+把论文交给 [AI Paper Review](skills/ai-paper-review.md)，有条件的话附上最接近的相关工作。根据目的选择一种问法：
+
+- **投稿前审自己的稿子：** 摘要承诺了什么？哪组对照最关键？即使提出的解释不成立，还有什么贡献站得住脚？请区分改写能解决的问题和需要补证据的问题。
+- **决定是否跟进一篇论文：** 相比当时已有的方案，它解决了什么问题？放到今天，还有什么值得沿用？在我的研究条件下，哪个假设最容易失效？什么实验结果会让你改变建议？
+
+## 如何使用
+
+- **接入已有的 AutoResearch 系统：** 在相应阶段加载 Skill 和已有材料。例如，第一版实验表格出来后、起草摘要之前，用 Claim–Evidence Check 核查结论。
+- **直接在对话中使用：** 粘贴 Skill 的指令和研究材料，说明你需要做什么决定。
+- **使用支持 `SKILL.md` 的 Agent：** 将整个文件连同开头的名称和描述保存到 `<技能目录>/<技能名>/SKILL.md`。例如，将 `skills/research-taste.md` 保存为 `<技能目录>/research-taste/SKILL.md`。
+
+向 AI 提供稿件、审稿意见和实验记录前，请先确认保密要求和会议政策允许这样使用。

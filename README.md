@@ -1,5 +1,7 @@
 # Writing AI Conference Papers
 
+English · [简体中文](README.zh-CN.md)
+
 **[Read the original handbook](Handbook.md)** by [hzwer](https://github.com/hzwer) and [DingXiaoH](https://github.com/DingXiaoH) · [Skills for AutoResearch](#research-and-writing-skills) · [Common experimental pitfalls](NotGoodIdeas.md)
 
 > Discovering new phenomena and sharing new ideas matter more than performance gains.
@@ -49,11 +51,18 @@ Pick the check your existing workflow is missing. Each skill is a standalone Mar
 
 | Skill | What to ask your agent | Read the reasoning |
 | --- | --- | --- |
-| [AI Paper Review](skills/ai-paper-review.md) | Read the draft without my notes. Where does the argument first lose you? | [Shorten Confusion Time](Handbook.md#shorten-confusion-time) |
+| [AI Paper Review](skills/ai-paper-review.md) | What did this paper establish? What should I revise as an author or build on as a researcher? | [Shorten Confusion Time](Handbook.md#shorten-confusion-time) |
 | [Reduce AI Tone](skills/reduce-ai-tone.md) | Mark sentences that add nothing. Keep my voice and technical qualifications. | [Enhance Logical Strength](Handbook.md#enhance-logical-strength) |
 | [Paper Compression](skills/paper-compression.md) | Meet the length limit without losing the comparison, assumptions, or exceptions. | [Increase Information Density](Handbook.md#increase-information-density) |
 | [Deadline Check](skills/deadline-check.md) | Check the final PDF and submission details against this year's venue rules. What remains unchecked? | [Checklist for the Last Few Hours](Handbook.md#checklist-for-the-last-few-hours) |
 | [Rebuttal](skills/rebuttal.md) | Which objections threaten the main result? Draft answers within the response limit. | [Common Negative Review Comments](Handbook.md#common-negative-review-comments) |
+
+### Two ways to review a paper
+
+Use [AI Paper Review](skills/ai-paper-review.md) with the manuscript and, when available, the closest related work. Choose the question that fits your goal:
+
+- **Before submission:** What does the abstract promise? Identify the comparison that matters most. If the proposed explanation is wrong, which contribution still stands? Separate edits from missing evidence.
+- **Before building on a paper:** What did it establish relative to the alternatives at the time? What, if anything, is worth reusing today? Name the assumption most likely to fail in my setting and one test that would change your recommendation.
 
 ## Using a skill
 
