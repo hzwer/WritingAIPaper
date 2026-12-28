@@ -2,11 +2,11 @@
 
 黄哲威 · [hzwer](https://github.com/hzwer) · [中文首页](README.zh-CN.md)
 
-在 [WritingAIPaper](skills/) 里整理了 17 个 AI 科研 skill，供大家给自己的 AutoResearch 系统查漏补缺。
+在 WritingAIPaper 里整理了 17 个 AI 科研 skill（[中文版](skills-CN/) · [英文原版](skills/)），供大家给自己的 AutoResearch 系统查漏补缺。
 
 ## 一、读论文
 
-### 01　哪组实验最值得讲？ · [Paper Reading](skills/paper-reading.md)
+### 01　哪组实验最值得讲？ · [Paper Reading](skills-CN/paper-reading.md)
 
 准备组会时，可以把论文里最重要的一张表拿出来，先遮住结果。按读这篇论文之前的理解，你觉得哪一行应该最好？哪两行应该差不多？
 
@@ -14,7 +14,7 @@
 
 让 AI 帮忙读论文，我比较关心它能不能把这个预期的来龙去脉讲清楚。前人做过什么实验，得出了什么结论？这篇文章改了哪个条件，才看到了不一样的结果？最好能一路讲到原文里的公式、实验设置和表格。能把 abstract 扩写成两页纸，离读懂一篇论文还挺远的。
 
-### 02　读完以后，准备拿走什么？ · [Research Insight](skills/research-insight.md)
+### 02　读完以后，准备拿走什么？ · [Research Insight](skills-CN/research-insight.md)
 
 一篇论文当年解决了很重要的问题，今天可能已经没有必要把它的方法复现一遍了。倒是作者为了排除某种解释设计的一组对照，换几个方向都用得上。
 
@@ -24,7 +24,7 @@
 
 ## 二、选题
 
-### 03　如果明天就被刷榜了，还剩下什么？ · [Research Taste](skills/research-taste.md)
+### 03　如果明天就被刷榜了，还剩下什么？ · [Research Taste](skills-CN/research-taste.md)
 
 一个新方法，在几个任务上都涨点了。继续做下去，很自然地会再找几个任务，看看还能不能涨。
 
@@ -36,7 +36,7 @@
 
 反过来，如果一个方法只需要改几行代码，在十几个模型上稳定有效，几乎不增加开销，只要实验没做错，哪怕作者还没弄明白为什么有效，我也愿意给强接收。发现一个大家都解释不了的现象，本身就很有意思。
 
-### 04　换个名字，别人做过没有？ · [Novelty Check](skills/novelty-check.md)
+### 04　换个名字，别人做过没有？ · [Novelty Check](skills-CN/novelty-check.md)
 
 你准备写进标题的贡献，可能是前人没给起名字的一组消融。
 
@@ -44,7 +44,7 @@
 
 查新的结果里，我最想看的是**哪篇论文最有可能让这句话写不下去**。把对应段落找出来，看看它是提了一句这种可能性，已经做过，还是连我们打算验证的性质也一起验证了。三种情况，剩下能写的东西很不一样。
 
-### 05　这个题目值得投半年吗？ · [Research Idea Review](skills/research-idea-review.md)
+### 05　这个题目值得投半年吗？ · [Research Idea Review](skills-CN/research-idea-review.md)
 
 > 假如明天就把这个问题完美地解决了，谁会在意？<br>
 > 假如真要花半年才能解决，到时候他们还会在意吗？
@@ -55,7 +55,7 @@
 
 还有一类题目容易开坑太大。定义新任务、收数据、做评测，论文里写希望社区继续探索。可以先假设以后没人来填这个坑，看看第一篇工作本身留下了什么。
 
-### 06　有了初步观察，论文就可以动笔了 · [Rough First Draft](skills/rough-first-draft.md)
+### 06　有了初步观察，论文就可以动笔了 · [Rough First Draft](skills-CN/rough-first-draft.md)
 
 有了一个值得解释的现象，或者读完几篇论文，对一个老问题有了新的理解，就可以试着写一版初稿，不必等所有实验做完。
 
@@ -67,7 +67,7 @@
 
 ## 三、实验
 
-### 07　消融做全了，验证了动机吗？ · [Experiment Design](skills/experiment-design.md)
+### 07　消融做全了，验证了动机吗？ · [Experiment Design](skills-CN/experiment-design.md)
 
 很多论文有几个模块，消融表里就有几行。加上去涨了，拿下来掉了。至于前面花了两页篇幅讲的设计动机，可能一行实验都没验证。
 
@@ -75,7 +75,7 @@
 
 让 AI 设计消融时，可以加个限制：**只够再跑一组实验。** 先找一个也能解释现有结果的说法，再挑一组两种说法预测不同的实验。如果两边都预期涨点，跑完又涨了，分歧还在。
 
-### 08　表格里的数是怎么来的？ · [Experiment Audit](skills/experiment-audit.md)
+### 08　表格里的数是怎么来的？ · [Experiment Audit](skills-CN/experiment-audit.md)
 
 代码改对了，任务跑完了，评测也出了数。有没有可能这次改动压根没参与评测？
 
@@ -85,7 +85,7 @@
 
 如果只能查一部分，我会特意挑一条失败记录，看看它最后去了哪里。机器掉线了，没法据此评价方法。可如果研究的是在给定显存下能训多大的模型，排除了环境和配置问题以后，稳定复现的显存溢出恰好是研究结果。
 
-### 09　被淘汰的实验里有什么？ · [Research Discovery](skills/research-discovery.md)
+### 09　被淘汰的实验里有什么？ · [Research Discovery](skills-CN/research-discovery.md)
 
 AutoResearch 跑了几百轮，前几轮就找到一个很有效的改动 A。后来又加了十几个改动。等论文快写完了，做消融，把 A 拿掉，居然一点也不掉。
 
@@ -97,7 +97,7 @@ AutoResearch 跑了几百轮，前几轮就找到一个很有效的改动 A。�
 
 如果只缺这一组，就把这个缺口记下来。四组都找齐了，也得记住，这个猜想是翻了几百轮记录以后挑出来的。先写下一条可以在新条件下验证的预测，比如「换一个模型，加入 B 以后，A 的收益仍会明显减小」。具体怎么控制变量、跑哪些配置，留给实验设计。
 
-### 10　每个数都对，结论呢？ · [Claim–Evidence Check](skills/claim-evidence-check.md)
+### 10　每个数都对，结论呢？ · [Claim–Evidence Check](skills-CN/claim-evidence-check.md)
 
 自己的方法在每个任务上分别调参，baseline 用原作者推荐的一套通用配置。两个数都可以复现。要说涨点来自方法本身，还得知道给 baseline 同样的调参预算以后，差距剩多少。
 
@@ -107,7 +107,7 @@ AutoResearch 跑了几百轮，前几轮就找到一个很有效的改动 A。�
 
 所以这里要给 AI 看两份材料：一份是论文，另一份是**这张表怎么选出来的**。把摘要里最重要的几句话逐句对应到实验，证据只够支持半句，就把能留下的半句写出来。
 
-### 11　已经做到这个份上了，还要不要继续？ · [Early Stopping](skills/early-stopping.md)
+### 11　已经做到这个份上了，还要不要继续？ · [Early Stopping](skills-CN/early-stopping.md)
 
 过去三个月花掉的时间和算力，无论项目继续还是放弃，都收不回来了。这就是沉没成本。「已经做了三个月」本身不能成为再做三个月的理由。
 
@@ -121,7 +121,7 @@ AutoResearch 跑了几百轮，前几轮就找到一个很有效的改动 A。�
 
 ## 四、改论文
 
-### 12　读者以为你做了什么？ · [AI Paper Review](skills/ai-paper-review.md)
+### 12　读者以为你做了什么？ · [AI Paper Review](skills-CN/ai-paper-review.md)
 
 不要让一路参与研究的那个 Agent 充当论文的第一位读者。它跟作者一样，知道某个设计为什么要这么做，为什么不和某个方法比，附录里哪张表最重要。
 
@@ -131,19 +131,19 @@ AutoResearch 跑了几百轮，前几轮就找到一个很有效的改动 A。�
 
 改稿时，证据能支持多强的结论，就写到多强。比如把「提高训练效率」改成「相同步数下验证集分数更高」，这句话严谨了，标题里那个 Efficient 还能不能留？
 
-### 13　引用的论文里真有这句话吗？ · [Citation Check](skills/citation-check.md)
+### 13　引用的论文里真有这句话吗？ · [Citation Check](skills-CN/citation-check.md)
 
 一篇论文在引言里提出过一种猜想，实验部分又解释了为什么证据还不够。摘引的时候只取引言里的半句话，「有人猜过」就变成了「已有研究证明」。作者、标题、年份和 DOI 可以全对。
 
 所以同一篇文献在正文里引了三次，就有三处要查。优先看决定创新性、基线数值和机制解释的引用。让 AI 找到被引版本里的具体段落或表格，看看它支持的是整句话，还是逗号前面的那一小段。原文拿不到的，单独列出来。
 
-### 14　先试试只删不改 · [Reduce AI Tone](skills/reduce-ai-tone.md)
+### 14　先试试只删不改 · [Reduce AI Tone](skills-CN/reduce-ai-tone.md)
 
 用 AI 润色一段话，原来一句直接的观察，前面多了一句铺垫，后面又跟了一句意义重大的总结。再润色一遍，三句话就更难分开了。
 
 可以让它只用删除线标出建议整句删掉的地方，其他字不动。这样作者扫一眼就知道它准备删掉什么。要是把「这充分说明了」去掉，发现前后两件事其实没什么关系，那就回头补论证。
 
-### 15　超了半页，先看哪一段可以不写 · [Paper Compression](skills/paper-compression.md)
+### 15　超了半页，先看哪一段可以不写 · [Paper Compression](skills-CN/paper-compression.md)
 
 逐句压缩很容易先把实验条件、限制和例外删了。可以先找那些从左到右把表格念了一遍的段落。读者自己能看出来谁高谁低，正文留给表里最出乎意料的结果。
 
@@ -151,13 +151,13 @@ AutoResearch 跑了几百轮，前几轮就找到一个很有效的改动 A。�
 
 ## 五、投稿和 rebuttal
 
-### 16　检查审稿人最终会拿到的版本 · [Deadline Check](skills/deadline-check.md)
+### 16　检查审稿人最终会拿到的版本 · [Deadline Check](skills-CN/deadline-check.md)
 
 最后一轮实验更新了主表，摘要和投稿系统里还是旧数字。正文收窄了结论，补充材料里的图注没有改。匿名版重新编译过，附件还是上周打包的。
 
 截稿前把当年对应 track 的要求、最终 PDF、附件清单、能提供的投稿页面信息和剩余时间交给 AI。先看可能导致退稿或来不及提交的问题。没看到的文件和页面，单独列给作者核对。最后留点时间，把系统里的文件下载回来再看一眼。
 
-### 17　审稿人说 incremental，怎么回？ · [Rebuttal](skills/rebuttal.md)
+### 17　审稿人说 incremental，怎么回？ · [Rebuttal](skills-CN/rebuttal.md)
 
 有可能他认为前人已经做过了。那就把最接近的工作拿出来，精确指出多做了哪一步。
 

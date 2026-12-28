@@ -1,6 +1,6 @@
 # Writing AI Conference Papers
 
-English · [简体中文](README.zh-CN.md) · [中文指南：AI 科研 skill](AutoResearch.zh-CN.md)
+English · [简体中文](README.zh-CN.md) · [中文版 Skills](skills-CN/) · [中文指南：AI 科研 skill](AutoResearch.zh-CN.md)
 
 **[Read the original handbook](Handbook.md)** by [hzwer](https://github.com/hzwer) and [DingXiaoH](https://github.com/DingXiaoH) · [Skills for AutoResearch](#research-and-writing-skills) · [Common experimental pitfalls](NotGoodIdeas.md)
 
