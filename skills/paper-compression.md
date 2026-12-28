@@ -21,4 +21,4 @@ Read the revision without the original. Can the reader still reconstruct who did
 
 Return the revised text and before/after counts using the same method when measurable. Do not infer a PDF page count from source length. If the target requires losing information, give the shortest faithful version and identify the remaining tradeoff for the author.
 
-**Example:** “Compared with B, A achieved a lower error on 36 of the 64 clips we sampled. However, the mean error was higher for A than for B.” → “A beat B on 36/64 sampled clips but had higher mean error.” Cutting the second clause would change which model readers might choose.
+**Hypothetical example:** “In our experiments, we found that A was faster than B, but only when the cache was warm.” → “A was faster than B only with a warm cache.” Dropping the condition would change the claim.
