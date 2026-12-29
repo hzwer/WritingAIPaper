@@ -4,6 +4,8 @@
 
 English · [简体中文](README.zh-CN.md) · [中文版 Skills](skills-CN/) · [中文指南：AI 科研 skills](AutoResearch.zh-CN.md)
 
+![Research and writing workflow: read prior work, ask a question, test it, check the results, write and submit.](WritingAIPaper.svg)
+
 **[Read the original handbook](Handbook.md)** by [hzwer](https://github.com/hzwer) and [DingXiaoH](https://github.com/DingXiaoH) · [Skills for AutoResearch](#research-and-writing-skills) · [Common experimental pitfalls](NotGoodIdeas.md)
 
 > Discovering new phenomena and sharing new ideas matter more than performance gains.
