@@ -25,6 +25,8 @@ Distinguish the paper's account of prior work from sources you checked yourself.
 
 Set aside the size of the reported gain. Whose practice or understanding would change if this specific problem were solved? Then assume the proposal works. Describe it and its closest predecessor in the same terms and identify the smallest substantive difference. Return to the evidence: what do we now know that we did not know before? A new idea can remain untested; a careful replication can correct an important misconception.
 
+When reuse is part of the contribution, distinguish breadth of application from ease of reuse. Which genuinely different tasks can use the result directly? What data, compute, and code changes would another team need to adopt just one metric or component? Don't substitute the cost of reproducing the entire study for the cost of using that part.
+
 When scoring dimensions, follow the supplied rubric. If one flaw lowers several scores, justify each deduction. For example, giving one method twice the compute complicates attribution. That alone does not make the problem unimportant, the idea derivative, or the writing unclear. If the claimed contribution is a compute saving, explain why that too is at stake. Where the rubric permits, mark insufficient evidence as unknown rather than assigning a midpoint.
 
 ## Test defensibility
