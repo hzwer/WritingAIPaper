@@ -1,53 +1,24 @@
-# AI 会议论文写作指南
+# AutoResearch 与论文写作 Skills
 
-[![许可证：MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[English](README.md) · 简体中文 · [浏览全部 17 个 Skills](#ai-科研与写作-skills) · [如何使用](#如何使用) · [原版写作手册](Handbook.md)
 
-[English](README.md) · 简体中文
+**17 个独立的 Markdown 技能**，提供[中文版](skills-CN/)和[英文版](skills/)。可以接入 AutoResearch 流程，帮 Agent 判断下一轮实验做什么；也可以直接用于论文写作，核查论据、精简表达、回复审稿意见。
 
-中文指南 · **[AI 科研 skills](AutoResearch.zh-CN.md)**
+![科研与写作流程：读文献、提问题、做实验、核查结果、写作、投稿。](WritingAIPaper.svg)
 
-从研读文献到投稿回复，按研究阶段介绍 17 个 Skill 的用途、所需材料和判断依据。
+## AutoResearch：下一轮实验做什么？
 
-**[阅读英文原版手册](Handbook.md)** · 作者：[hzwer](https://github.com/hzwer)、[DingXiaoH](https://github.com/DingXiaoH) · [AI 科研与写作 Skills](#ai-科研与写作-skills) · [常见实验误区](NotGoodIdeas.md)
+一轮扫参结束后，把包括失败尝试在内的完整记录交给 Agent。先用[发现新现象](skills-CN/research-discovery.md)找出一条被排名掩盖的规律，提出可验证的预测。再用[研究止损](skills-CN/early-stopping.md)判断这条预测值不值得再花一次实验预算。
 
-> 比起性能提升，更重要的是发现新现象、分享新想法。
->
-> —— [手册：提炼核心想法](Handbook.md#find-the-core-idea)
-
-AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天就有人刷掉了这个分数，读者还能从你的论文里学到什么？**
-
-[写作手册](Handbook.md)讨论了如何提炼一项工作的贡献、组织论证，让读者看懂你的发现。下面的 Skill 把这些问题提前到选题和实验阶段，供大家给自己的 AutoResearch 系统查漏补缺。
-
-## 抽到一个好结果，只是有了条研究线索
-
-尝试的方案越多，越容易碰巧得到一个看起来很有说服力的结果。即使涨点纯属随机波动，AI 也能给表现最好的方案写出一套听起来很合理的解释。
-
-在给一项工作署名之前，至少要能用自己的话回答三个问题：
-
-- **为什么这个指标有价值？** 指标提高了，会改变谁的做法，或者改变我们对这个问题的什么认识？
-- **最相关的几篇论文究竟证明了什么？** 它们的结论依赖哪些前提？哪些对照实验让你信服？
-- **如果 AI 错了，你怎么知道？** 能否用没有参与方案筛选的独立证据，设计一项有可能推翻当前结论的验证？
-
-如果暂时答不上来，先读原论文、检查代码、复现关键对照。解释写得流畅与否，不能用来判断它的真假。
-
-## 下一轮实验前，先试试这样问
-
-把 [Experiment Design · 实验设计](skills-CN/experiment-design.md) 的指令、训练曲线和实验配置交给 Agent：
+如果值得，就把训练曲线和配置交给[实验设计](skills-CN/experiment-design.md)。例如：
 
 > 在当前训练预算下，我们的方法领先。它是用更少的计算量达到了同样的效果，还是在更大的训练预算下依然有优势？先看看已有的 checkpoint 能回答哪些问题。预算只够再跑一次，只有当结果可能改变论文结论时，才建议追加实验。
 
-再对照手册里[关于论证严谨性的讨论](Handbook.md#consider-defensibility)，检查 Agent 的回答。如果论文打算说「收敛更快」，读者能否看出比较时**固定的是什么**：训练步数、token 数、计算量，还是实际耗时？
+看回答时，检查两点：比较时**固定的是什么**（训练步数、token 数、计算量，还是实际耗时）？不同结果分别会怎样改变论文结论？
 
 ## AI 科研与写作 Skills
 
-以下 17 个 Skill 都是独立的 Markdown 文件，点击表中的标题即可阅读[简体中文译版](skills-CN/)，也可以对照[英文原版](skills/)。无论是准备组会、评审论文，还是完善已有的 AutoResearch 流程，都可以按需选用。
-
-**按你要做的判断来选，不必按顺序执行。**
-
-- **读论文：** Paper Reading 讲清楚原文的发现；Research Insight 判断哪些东西值得迁移到自己的工作中。
-- **选方向：** Research Taste 比较研究问题，Novelty Check 查先例。准备立项时用 Research Idea Review，有了初步结果、考虑追加投入时用 Early Stopping。
-- **做实验：** Research Discovery 从历史记录里提炼候选现象和一条预测；需要具体配置、对照和预算时用 Experiment Design。
-- **审结果：** 数字怎么来的，查 Experiment Audit；数字支持哪句话，查 Claim–Evidence Check；整篇贡献是否成立，看 AI Paper Review；引文是否支持原句，看 Citation Check。
+按你现在要做的判断来选，每个技能都能单独使用。
 
 ### 研读论文与提炼研究启发
 
@@ -90,6 +61,12 @@ AutoResearch 系统可以告诉你哪次实验的分数最高。**如果明天�
 - **使用支持 `SKILL.md` 的 Agent：** 将整个文件连同开头的名称和描述保存到 `<技能目录>/<技能名>/SKILL.md`。例如，将 `skills-CN/research-taste.md` 保存为 `<技能目录>/research-taste/SKILL.md`。中英文版的技能名相同，安装时二选一即可。
 
 向 AI 提供稿件、审稿意见和实验记录前，请先确认保密要求和会议政策允许这样使用。
+
+## 延伸阅读
+
+- [AI 会议论文写作指南（英文原版）](Handbook.md)，作者：[hzwer](https://github.com/hzwer)、[DingXiaoH](https://github.com/DingXiaoH)
+- [常见实验误区](NotGoodIdeas.md)
+- [中文指南：AI 科研 skills](AutoResearch.zh-CN.md)
 
 ## 许可证
 
