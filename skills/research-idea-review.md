@@ -5,7 +5,7 @@ description: Decide whether a concrete AI research proposal merits an initial in
 
 # Is this idea worth pursuing?
 
-Start with the decision the researcher faces. A useful engineering shortcut, a publishable explanation, and a promising thesis topic can be different answers for the same proposal.
+Distinguish “Is this worth doing?” from “How can we make this work?” If the author has chosen a direction, stick to the question and core approach they last confirmed. Recommend the most promising first step given the resources at hand and explain why it might work. Unless the author asks to reconsider the topic, skip the full review below. Discussing an alternative doesn't mean the author has chosen it.
 
 ## Why now, and why still then?
 

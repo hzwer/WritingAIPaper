@@ -5,7 +5,9 @@ description: Produce a concrete experiment or ablation plan for a defined questi
 
 # Which experiment would change the decision?
 
-State the decision and the precise claim at stake. Check the authorized project records for existing comparisons and budget limits. If a key constraint remains unknown, give a conditional plan and flag which choice depends on it.
+When the author has an improvement in mind, start with what to change, why it might work, and what should improve. Stick to the author's stated goal and design a fair comparison that tests whether the change helps. If results disappoint, report them honestly, look for the cause in failed examples, and suggest the most promising adjustment. Don't turn the project into a benchmark comparison on your own.
+
+Start from existing experiments and the available budget. Use only the sections below that matter to the question at hand. Which conclusion in the paper or next step would another experiment change? If you can't say, leave it out. Once the evidence supports a clear account of the improvement, suggest writing it up rather than chasing the highest score.
 
 ## Match the test to the claim
 

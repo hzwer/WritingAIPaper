@@ -5,7 +5,9 @@ description: Build the smallest complete, critique-ready version of a research p
 
 # Make the whole thing visible
 
-Start with an observation or a concrete insight from the available notes, results, or related work. If you can find neither in the authorized materials, frame the draft around an open question and flag the missing premise rather than inventing a finding. Produce an artifact someone can criticize now, not an experiment plan. Ask what can only go wrong when the pieces meet.
+Write a short draft around the author's chosen idea: where the previous approach fell short, what the author changed, and how it worked in practice. If the experiments haven't run yet, describe expectations, not findings. Derive a question from notes or related work only if the author hasn't settled on one.
+
+Write as if explaining the work to a fellow student in the field. Prefer “After we changed the sampling method, the detector missed fewer small objects” to “We validated the effectiveness of the proposed approach.” State results directly. Mention limitations when they affect interpretation, without trying to preempt an imagined reviewer in every sentence.
 
 ## Cover one path end to end
 
